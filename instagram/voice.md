@@ -194,6 +194,7 @@ Rien de mesuré pour l'instant (premier reel publié le 19/11).
   accroche du 01b (texte lisible dès l'image 1, « Streamers GTA 6 : votre live de 4 h… »)
   retient 57 % des gens après 3 s, contre 38 % (01) et 41 % (05). À garder. Point faible
   suivant : le milieu (durée moyenne ~25 % de la vidéo sur les 3 reels) → raccourcir à
-  15-20 s et relancer l'attention toutes les 3-4 s. Chaque dimanche :
+  15-20 s et relancer l'attention toutes les 3-4 s. - 29/11 (confiance forte, 3 reels sur 10 jours) : un reel vit 2 à 3 jours puis s'arrête (0 à 2 vues/jour ensuite). Sans publication, les vues des reels tombent à zéro : la régularité compte plus que tout le reste à ce stade. Toujours 0 commentaire CLIP malgré ~600 vues : l'appel à l'action « Commentez CLIP » ne déclenche rien seul → tester un appel plus simple (« Écrivez CLIP en DM ») et la réponse auto ManyChat.
+Chaque dimanche :
 garder les accroches et formats qui retiennent au-delà de 3 s, abandonner ceux
 qui décrochent, noter ici la règle tirée de chaque bilan.
