@@ -1,3 +1,7 @@
+# Point du 30/11/2026 (check du matin vérifié, 7 h 40)
+
+- 11 abonnés (+1). Reels à l'arrêt (0 vue). Portée du dimanche 29/11 : 4 (comme le dimanche 22/11), ~200 en semaine. 03/02/04 non publiés. 0 commentaire, 0 devis. Outils OK.
+
 # Point du 29/11/2026 (check vérifié + bilan de semaine)
 
 - Semaine 23-28/11 : 0 publication, +53 vues sur les reels, abonnés 8 → 10, 0 commentaire / DM / devis / clic. Le compte touche ~200 personnes/jour hors reels (origine non vérifiée). 03/02/04 toujours non publiés. Production série 2 en attente du go de Neelsen.
