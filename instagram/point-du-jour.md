@@ -1,3 +1,7 @@
+# Point du 01/12/2026 (check du matin vérifié, 7 h 40)
+
+- 11 abonnés. Reels +1 vue chacun. Portée du compte retombée à 5 (29/11) et 1 (30/11). 03/02/04 non publiés (prêts depuis 10 jours). 0 commentaire, 0 devis. Outils OK.
+
 # Point du 30/11/2026 (check du matin vérifié, 7 h 40)
 
 - 11 abonnés (+1). Reels à l'arrêt (0 vue). Portée du dimanche 29/11 : 4 (comme le dimanche 22/11), ~200 en semaine. 03/02/04 non publiés. 0 commentaire, 0 devis. Outils OK.
