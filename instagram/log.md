@@ -31,3 +31,5 @@ https://www.instagram.com/reel/Df_6tdEDIhC/ (01b, publié le 21/11 à 10 h 33 pa
 30/11 7 h 40 (relevé vérifié) : reels inchangés (248 / 185 / 182, 0 vue en 24 h). 11 abonnés (+1). 3 publications : 03/02/04 toujours pas en ligne. Portée du compte le 29/11 : 4 (dimanche ; même chute le dimanche 22/11 : 4) contre ~200 en semaine — piste : l'activité de Neelsen en semaine (stories / abonnements) fait la portée ; non vérifié.
 
 01/12 7 h 40 (relevé vérifié) : 01 = 249 (+1), 05 = 186 (+1), 01b = 183 (+1, tenue 3 s 56 %). 11 abonnés. 3 publications : 03/02/04 toujours pas en ligne. Portée du compte : 5 le 29/11, 1 le 30/11 (lundi) — l'hypothèse « activité de semaine » ne tient plus ; la portée ~200/j du 24 au 28/11 reste inexpliquée (non vérifié).
+
+02/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 186 / 183). 11 abonnés. 3 publications (03 : publication de 12 h 10 annulée par Neelsen le 01/12). Portée du compte le 01/12 : 0.

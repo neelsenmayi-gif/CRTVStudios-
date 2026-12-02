@@ -1,3 +1,7 @@
+# Point du 02/12/2026 (check du matin vérifié, 7 h 40)
+
+- Compte à l'arrêt : 0 vue nouvelle sur les reels, portée 0 le 01/12. 11 abonnés. Publication du 03 annulée par Neelsen le 01/12. Outils OK.
+
 # Point du 01/12/2026 (check du matin vérifié, 7 h 40)
 
 - 11 abonnés. Reels +1 vue chacun. Portée du compte retombée à 5 (29/11) et 1 (30/11). 03/02/04 non publiés (prêts depuis 10 jours). 0 commentaire, 0 devis. Outils OK.
