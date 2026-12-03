@@ -35,3 +35,5 @@ https://www.instagram.com/reel/Df_6tdEDIhC/ (01b, publié le 21/11 à 10 h 33 pa
 02/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 186 / 183). 11 abonnés. 3 publications (03 : publication de 12 h 10 annulée par Neelsen le 01/12). Portée du compte le 01/12 : 0.
 
 03/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 186 / 183). 11 abonnés. 3 publications. Portée du compte : 0 le 01/12 et le 02/12.
+
+Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test de publicité de Lucas sur le premier reel, noté dans le plan de lancement (« Test publicité sur le premier reel », 23/11, 10 € = 2 €/jour pendant 5 jours). Les dates collent exactement ; à confirmer avec Lucas.

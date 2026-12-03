@@ -48,6 +48,7 @@ résume TOUT le reste et pointe vers les détails. Mettre à jour à chaque déc
   s'adresser à la cible ; 62 % d'abandon à 3 s sur le 01).
 - Stories à la une prêtes (`instagram/stories/png/`) : Comment ça marche (m1-m5 + c-how),
   Réalisations (vidéos Luna, AndrySoGood + r-fin + c-real). Idées : `instagram/stories/idees.md`.
+- 23/11 : test de pub par Lucas sur le premier reel (10 €, 2 €/j pendant 5 j, noté dans le plan de lancement) → explique très probablement la portée ~200/j du 24 au 28/11 (0 clic lien, +2-3 abonnés).
 - Bio : 3 options rédigées (A conseillée). Légendes : `instagram/legendes/`. Planning : `instagram/plan.md`.
 
 ## 4. Production vidéo (comment refaire un reel)
