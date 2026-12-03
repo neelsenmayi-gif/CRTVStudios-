@@ -93,6 +93,7 @@ résume TOUT le reste et pointe vers les détails. Mettre à jour à chaque déc
 - Fonctionne (18/11). Accusé de réception client envoyé (vérifié 20/11). Correctif prêt sur la branche
   (nouvel essai minimal + alerte à contact@ si Brevo refuse) : en attente du feu vert de Neelsen.
 - 20/11 21 h 14 « Gemma » = spam (instagrow.business), retiré de la liste 2. Piste : Cloudflare Turnstile.
+- 02/12 15 h 15 « Sofiane » = 2e spam (LemmiLink, vente de liens SEO, option « Vidéo YouTube »), ajouté à la liste 2 : retrait proposé à Neelsen.
 
 ## 7. Routines
 - Tous les matins 7 h 38 : tâche planifiée « Bilan Instagram du matin » → skill `bilan-instagram`.

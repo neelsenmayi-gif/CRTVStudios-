@@ -26,7 +26,7 @@ Format : `- [ ] [P?] Qui — Tâche (ajoutée le JJ/MM)`. Les tâches faites pas
 - [ ] [P3] Neelsen — Supprimer l'ancien plan de lancement et le dossier vide dans le Drive (19/11)
 - [ ] [P3] Neelsen + Lucas — Demander le reclassement de crtvstudios.fr sur FortiGuard (le filtre Fortinet des réseaux d'entreprise bloque le site, cause confirmée le 26/11) : pas urgent, à traiter ensemble plus tard (décision de Neelsen, 26/11)
 - [ ] [P3] Neelsen — Notifications iPad pour contact@ (17/11, en suspens)
-- [ ] [P3] Neelsen — Cloudflare Turnstile si d'autres spams arrivent (21/11, proposé)
+- [ ] [P2] Neelsen — Cloudflare Turnstile sur le formulaire : 2e spam reçu le 02/12 (21/11, passage en P2 proposé le 03/12)
 - [ ] [P3] Neelsen + Lucas — Contenu des niveaux YouTube, phrase de remboursement (avant)
 - [ ] [P3] Neelsen — Pages légales après immatriculation de la SAS (janvier 2027)
 
