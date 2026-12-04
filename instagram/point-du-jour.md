@@ -1,3 +1,7 @@
+# Point du 04/12/2026 (check du matin vérifié, 7 h 40)
+
+- Compte à l'arrêt (portée 0 depuis 3 jours, reels inchangés). 11 abonnés. Aucune nouvelle demande. Outils OK.
+
 # Point du 03/12/2026 (check du matin vérifié, 7 h 40)
 
 - Compte à l'arrêt (portée 0 les 01 et 02/12, reels inchangés). 11 abonnés. Formulaire : « Sofiane » 02/12 15 h 15 = 2e SPAM (LemmiLink, vente de liens SEO), ajouté à la liste Brevo 2 (3 contacts). Outils OK.
