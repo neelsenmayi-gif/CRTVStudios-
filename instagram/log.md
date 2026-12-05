@@ -39,3 +39,5 @@ https://www.instagram.com/reel/Df_6tdEDIhC/ (01b, publié le 21/11 à 10 h 33 pa
 Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test de publicité de Lucas sur le premier reel, noté dans le plan de lancement (« Test publicité sur le premier reel », 23/11, 10 € = 2 €/jour pendant 5 jours). Les dates collent exactement ; à confirmer avec Lucas.
 
 04/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 186 / 183) depuis 3 jours. 11 abonnés. 3 publications. Portée du compte : 0 du 01 au 03/12.
+
+05/12 7 h 40 (relevé vérifié) : reels inchangés depuis 4 jours (249 / 186 / 183). 11 abonnés. 3 publications. Portée du compte : 0 du 01 au 04/12.

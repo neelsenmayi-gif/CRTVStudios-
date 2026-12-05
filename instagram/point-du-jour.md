@@ -1,3 +1,7 @@
+# Point du 05/12/2026 (check du matin vérifié, 7 h 40)
+
+- Compte à l'arrêt depuis 4 jours (portée 0). 11 abonnés. Aucune demande. Outils OK. Neelsen silencieux depuis le 01/12 (décisions en attente : publication du 03, retrait du spam Brevo).
+
 # Point du 04/12/2026 (check du matin vérifié, 7 h 40)
 
 - Compte à l'arrêt (portée 0 depuis 3 jours, reels inchangés). 11 abonnés. Aucune nouvelle demande. Outils OK.
