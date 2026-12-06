@@ -1,3 +1,7 @@
+# Point du 06/12/2026 (check vérifié + bilan de semaine)
+
+- Semaine 30/11-05/12 : 0 publication, +3 vues reels, 11 abonnés (+1), portée ~0, 1 spam par le formulaire. Publication du 03 annulée le 01/12, aucune réponse de Neelsen depuis. Série 2 non produite (en attente du go). Outils OK.
+
 # Point du 05/12/2026 (check du matin vérifié, 7 h 40)
 
 - Compte à l'arrêt depuis 4 jours (portée 0). 11 abonnés. Aucune demande. Outils OK. Neelsen silencieux depuis le 01/12 (décisions en attente : publication du 03, retrait du spam Brevo).
