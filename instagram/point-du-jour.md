@@ -1,3 +1,7 @@
+# Point du 08/12/2026 (check du matin vérifié, 7 h 40)
+
+- Compte à l'arrêt (0 vue nouvelle, portée 0-1). 11 abonnés. Aucune demande. Outils OK. Toujours sans réponse de Neelsen depuis le 01/12.
+
 # Point du 07/12/2026 (check du matin vérifié, 7 h 40)
 
 - Compte toujours à l'arrêt (+1 vue, portée 0-1). 11 abonnés. Aucune demande. Outils OK. Pas de réponse de Neelsen depuis le 01/12.

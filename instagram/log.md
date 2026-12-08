@@ -45,3 +45,5 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 06/12 7 h 40 (relevé vérifié, bilan de semaine 30/11-05/12) : 0 publication, +3 vues sur les reels (1 chacun), abonnés 10 → 11 (29/11 → 06/12), portée du compte cumulée 1, 0 commentaire / DM / clic, 1 demande via le formulaire = spam (LemmiLink). Vues « compte » 860 malgré une portée ~0 : origine non vérifiée.
 
 07/12 7 h 40 (relevé vérifié) : 01 = 249, 05 = 187 (+1), 01b = 183. 11 abonnés. 3 publications. Portée du compte : 0 le 05/12, 1 le 06/12.
+
+08/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 187 / 183). 11 abonnés. 3 publications. Portée du compte : 1 le 06/12, 0 le 07/12.
