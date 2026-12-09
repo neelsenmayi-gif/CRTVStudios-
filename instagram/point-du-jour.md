@@ -1,3 +1,7 @@
+# Point du 09/12/2026 (check du matin vérifié, 7 h 40)
+
+- Aucun changement (reels, abonnés, portée 0). Aucune demande. Outils OK. Message court envoyé à Neelsen (proposé hier) : sans réponse depuis le 01/12.
+
 # Point du 08/12/2026 (check du matin vérifié, 7 h 40)
 
 - Compte à l'arrêt (0 vue nouvelle, portée 0-1). 11 abonnés. Aucune demande. Outils OK. Toujours sans réponse de Neelsen depuis le 01/12.
