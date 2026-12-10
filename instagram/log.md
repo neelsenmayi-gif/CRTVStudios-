@@ -49,3 +49,5 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 08/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 187 / 183). 11 abonnés. 3 publications. Portée du compte : 1 le 06/12, 0 le 07/12.
 
 09/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 187 / 183). 11 abonnés. 3 publications. Portée du compte : 0 les 07 et 08/12.
+
+10/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 187 / 183). 11 abonnés. 3 publications. Portée du compte : 0 les 08 et 09/12.
