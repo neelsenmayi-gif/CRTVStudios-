@@ -1,3 +1,7 @@
+# Point du 12/12/2026 (check du matin vérifié, 7 h 40)
+
+- Reels inchangés, 11 abonnés, portée 0. 2 « commentaires » comptés au niveau du compte le 11/12 mais introuvables (non vérifié) → Neelsen à vérifier dans l'app. Outils OK.
+
 # Point du 11/12/2026 (check du matin vérifié, 7 h 40)
 
 - Aucun changement. Aucune demande. Outils OK. Neelsen sans réponse depuis le 01/12.
