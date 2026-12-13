@@ -1,3 +1,7 @@
+# Point du 13/12/2026 (check vérifié + bilan de semaine)
+
+- Semaine 07-12/12 : 0 publication, +1 vue, 11 abonnés, portée 0, aucune demande. 2e semaine d'arrêt complet. Neelsen sans réponse depuis le 01/12 (13 jours).
+
 # Point du 12/12/2026 (check du matin vérifié, 7 h 40)
 
 - Reels inchangés, 11 abonnés, portée 0. 2 « commentaires » comptés au niveau du compte le 11/12 mais introuvables (non vérifié) → Neelsen à vérifier dans l'app. Outils OK.

@@ -55,3 +55,5 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 11/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 187 / 183). 11 abonnés. 3 publications. Portée du compte : 0 les 09 et 10/12.
 
 12/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 187 / 183). 11 abonnés. Le compte compte 2 commentaires le 11/12, mais 0 sur les 3 reels et aucun dans la liste des commentaires (30 j) : sans doute des réponses à une story ou sur un contenu non listé — non vérifié.
+
+13/12 7 h 40 (relevé vérifié, bilan semaine 07-12/12) : 0 publication, +1 vue reels (05), 11 abonnés (stable), portée 0, 0 clic, 0 devis, 2 commentaires au niveau du compte (11/12) introuvables. Compte à l'arrêt depuis le 29/11.
