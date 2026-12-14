@@ -166,14 +166,17 @@ function render3d(t) {
   const cta = window.CTA || 1e9;
   chars.forEach((c, i) => {
     const on = i === idx;
-    c.g.visible = on && t >= from;
-    if (!on) return;
+    // intervalles où le personnage est visible (window.CHARON), sinon tout le reel
+    const iv = (window.CHARON || [[0, 1e9]]).find(([a, b]) => t >= a - 1e-3 && t < b);
+    c.g.visible = on && !!iv && t >= from;
+    if (!c.g.visible) return;
     const a = clamp(amp(t) * 1.6);
-    // apparition : petit rebond quand le plan commence
-    const st = Math.min(since, t - from); const pop = st < 0.35 ? 1 - Math.pow(1 - Math.max(0, st) / 0.35, 3) : 1;
+    // apparition : petit rebond quand il arrive ; sortie : il descend hors champ
+    const st = Math.min(t - iv[0], t - from); const pop = st < 0.35 ? 1 - Math.pow(1 - Math.max(0, st) / 0.35, 3) : 1;
+    const out = smooth(clamp((t - (iv[1] - 0.25)) / 0.25));
     const sc = 0.85 + 0.15 * pop;
     c.g.scale.setScalar(sc);
-    c.g.position.y = -0.6 * (1 - pop);
+    c.g.position.y = -0.6 * (1 - pop) - 3 * out;
     // bouche
     c.mouth.scale.y = (c.tail ? 0.45 : 0.3) + a * (c.tail ? 0.9 : 0.95); c.mouth.scale.x = 1 - a * 0.15;
     if (c.tail) c.tail.rotation.x = Math.sin(t * 2.4) * 0.12 + a * 0.1;

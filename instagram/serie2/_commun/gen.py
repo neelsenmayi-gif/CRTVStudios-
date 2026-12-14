@@ -5,6 +5,7 @@ Mots : (texte, temps) ; un texte qui commence par * est en dégradé fuchsia -> 
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from specs import REELS
+import layout3d
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SERIE = os.path.dirname(HERE)
@@ -60,6 +61,12 @@ CSS = """
 .sticker { position: absolute; left: 50%; width: 1000px; height: 1026px; margin-left: -500px; transform-origin: 50% 100%;
   filter: drop-shadow(0 18px 40px rgba(0,0,0,.6)) drop-shadow(0 0 50px rgba(47,43,255,.55)); }
 .sticker img { width: 100%; height: 100%; display: block; }
+.illu { position: absolute; left: 40px; width: 1000px; height: 720px; transform-origin: 50% 0; opacity: 0; filter: drop-shadow(0 0 28px rgba(47,43,255,.35)); }
+.illu > svg { display: block; overflow: visible; }
+.illu svg svg { overflow: hidden; }
+.row.wrap { flex-wrap: wrap; gap: 22px; padding: 0 60px; }
+.row.wrap .pill { font-size: 46px; padding: 16px 30px; }
+.line { filter: drop-shadow(0 4px 12px rgba(5,6,13,.95)) drop-shadow(0 0 3px rgba(5,6,13,.9)); }
 .ptag { position: absolute; left: 0; right: 0; text-align: center; font: 800 42px/1 "Nunito"; letter-spacing: .12em; text-transform: uppercase; color: #c9cdff; }
 """
 
@@ -77,6 +84,10 @@ def words_html(ws):
 def prop_html(o):
     t, i = o["type"], o["id"]
     y = o.get("y", 0)
+    if t == "illu":
+        return f'<div class="illu" id="{i}" style="top:{y}px"></div>'
+    if t == "pills" and o.get("row_y"):
+        return f'<div class="row wrap" style="top:{o["row_y"]}px">' + "".join(f'<div class="pill{" gp" if lab.startswith("*") else ""}" id="{i}{k}">{lab.lstrip("*")}</div>' for k, (lab, s, yy) in enumerate(o["items"])) + "</div>"
     if t == "pills":
         return "".join(f'<div class="row" style="top:{yy}px"><div class="pill{" gp" if lab.startswith("*") else ""}" id="{i}{k}">{lab.lstrip("*")}</div></div>' for k, (lab, s, yy) in enumerate(o["items"]))
     if t == "icons":
@@ -113,6 +124,8 @@ def prop_html(o):
 
 def prop_js(o):
     t, i = o["type"], o["id"]
+    if t == "pills" and o.get("row_y"):
+        return [dict(type="pill", id=f"{i}{k}", s=s, dy=60) for k, (lab, s, yy) in enumerate(o["items"])]
     if t == "pills":
         return [dict(type="pill", id=f"{i}{k}", s=s, dx=(150 if k % 2 else -150)) for k, (lab, s, yy) in enumerate(o["items"])]
     if t == "icons":
@@ -122,6 +135,7 @@ def prop_js(o):
 
 
 def build(d, R):
+    layout3d.apply(d, R)
     scenes, sc_html, props, css = {}, [], [], []
     start = 0.0
     for k, sc in enumerate(R["scenes"]):
@@ -163,6 +177,7 @@ window.REEL = Object.assign({json.dumps(reel, ensure_ascii=False)}, {{
   custom(t) {{ for (const o of PROPS) PROP[o.type](t, o); }},
 }});
 </script>
+<script src="../../_commun/illus.js"></script>
 <script src="../../../reels/_base/base.js"></script>
 </body>
 </html>
@@ -181,6 +196,10 @@ window.REEL = Object.assign({json.dumps(reel, ensure_ascii=False)}, {{
         if o["type"] == "post": sfx.append([o["strike"], "cut", -8])
         if o["type"] == "dots": sfx += [[x, "tick", -14] for x in o["at"]]
         if o["type"] == "vf": sfx.append([o["s"], "cut", -10])
+        if o["type"] == "illu":
+            sfx.append([round(o["s"], 2), "pop", -11])
+            sfx += [[round(x, 2), "pop", -12] for x in o.get("at", [])[1:]]
+            if o.get("s2"): sfx.append([round(o["s2"], 2), "shine", -10])
     sfx += [[logo["in"], "impact", -5], [round(logo["in"] + 0.18, 2), "shine", -9], [logo["dock"], "whoosh", -15],
             [cta["in"], "riser>", -15], [cta["type"], "typing", -8], [round(cta["type"] + 0.1 * len(R["kw"]) + 0.1, 2), "ding", -10]]
     sfx.sort(key=lambda x: x[0])
