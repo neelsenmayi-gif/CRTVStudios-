@@ -21,7 +21,7 @@ const stills = opt("stills", null);
 const offset = Number(opt("offset", 0));
 
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args: ["--allow-file-access-from-files", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   await page.goto("file://" + path.join(dir, "motion", "reel.html"));
   await page.evaluate(() => window.ready);
