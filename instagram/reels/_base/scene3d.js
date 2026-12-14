@@ -111,7 +111,7 @@ function makeHost() { // animateur : lunettes, cheveux en pics, sweat bleu élec
 
 function makeCreatrice() { // créatrice : queue de cheval brune, boucles fuchsia, sweat dégradé fuchsia -> abricot
   const g = new THREE.Group();
-  const skin = flat("#a8715a"), hair = flat("#2a1712"), lip = flat("#3a0f1c");
+  const skin = flat("#b07a62", { emissive: "#4a2a20", emissiveIntensity: 0.55 }), hair = flat("#2a1712"), lip = flat("#8a2440");
   const geo = new THREE.CylinderGeometry(0.9, 1.1, 1.5, 7, 3);
   const col = [], pos = geo.attributes.position, cA = new THREE.Color(APRICOT), cB = new THREE.Color(FUCHSIA), tmp = new THREE.Color();
   for (let k = 0; k < pos.count; k++) { tmp.copy(cA).lerp(cB, (pos.getY(k) + 0.75) / 1.5); col.push(tmp.r, tmp.g, tmp.b); }
@@ -136,7 +136,7 @@ function makeCreatrice() { // créatrice : queue de cheval brune, boucles fuchsi
     const ear = new THREE.Mesh(new THREE.OctahedronGeometry(0.08, 0), new THREE.MeshBasicMaterial({ color: FUCHSIA })); ear.position.set(s_ * 0.6, -0.3, 0.05); head.add(ear);
   }
   const nose = new THREE.Mesh(new THREE.ConeGeometry(0.07, 0.16, 4), skin); nose.rotation.x = Math.PI / 2; nose.position.set(0, -0.1, 0.6); head.add(nose);
-  const mouth = box(0.22, 0.12, 0.05, lip); mouth.position.set(0, -0.3, 0.55); head.add(mouth);
+  const mouth = box(0.16, 0.08, 0.05, lip); mouth.position.set(0, -0.29, 0.56); head.add(mouth);
   return { g, head, mouth, eyes, mouthBase: 0.12, tail };
 }
 
@@ -175,7 +175,7 @@ function render3d(t) {
     c.g.scale.setScalar(sc);
     c.g.position.y = -0.6 * (1 - pop);
     // bouche
-    c.mouth.scale.y = 0.3 + a * (c.tail ? 1.3 : 0.95); c.mouth.scale.x = 1 - a * 0.15;
+    c.mouth.scale.y = (c.tail ? 0.45 : 0.3) + a * (c.tail ? 0.9 : 0.95); c.mouth.scale.x = 1 - a * 0.15;
     if (c.tail) c.tail.rotation.x = Math.sin(t * 2.4) * 0.12 + a * 0.1;
     // clignement toutes les ~3 s
     const bl = (t + i * 1.3) % 3.1; const close = bl < 0.12 ? 1 - Math.abs(bl - 0.06) / 0.06 : 0;
