@@ -109,28 +109,40 @@ function makeHost() { // animateur : lunettes, cheveux en pics, sweat bleu élec
   return { g, head, mouth, eyes, mouthBase: 0.2 };
 }
 
-function makeMascot() { // mascotte CRTV : cube dégradé fuchsia -> abricot, visage-écran
+function makeCreatrice() { // créatrice : queue de cheval brune, boucles fuchsia, sweat dégradé fuchsia -> abricot
   const g = new THREE.Group();
-  const geo = new THREE.BoxGeometry(1.9, 1.8, 1.6, 1, 4, 1);
-  const col = [], pos = geo.attributes.position, cA = new THREE.Color(FUCHSIA), cB = new THREE.Color(APRICOT), tmp = new THREE.Color();
-  for (let i = 0; i < pos.count; i++) { tmp.copy(cA).lerp(cB, (pos.getY(i) + 0.9) / 1.8); col.push(tmp.r, tmp.g, tmp.b); }
+  const skin = flat("#a8715a"), hair = flat("#2a1712"), lip = flat("#3a0f1c");
+  const geo = new THREE.CylinderGeometry(0.9, 1.1, 1.5, 7, 3);
+  const col = [], pos = geo.attributes.position, cA = new THREE.Color(APRICOT), cB = new THREE.Color(FUCHSIA), tmp = new THREE.Color();
+  for (let k = 0; k < pos.count; k++) { tmp.copy(cA).lerp(cB, (pos.getY(k) + 0.75) / 1.5); col.push(tmp.r, tmp.g, tmp.b); }
   geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
-  const bodyM = new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: 0.55, emissive: "#3a0820", emissiveIntensity: 0.5 });
-  const head = new THREE.Group(); head.position.y = 1.15; g.add(head);
-  const cube = new THREE.Mesh(geo, bodyM); head.add(cube);
-  const screen = box(1.45, 1.05, 0.04, flat(NIGHT, { roughness: 0.3 })); screen.position.set(0, 0.05, 0.81); head.add(screen);
-  const eyeM = new THREE.MeshBasicMaterial({ color: "#9b98ff" });
+  const body = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: 0.6, emissive: "#3a0820", emissiveIntensity: 0.35 }));
+  body.position.y = 0.2; g.add(body);
+  const collar = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.1, 4, 8), flat("#f2f2ff")); collar.rotation.x = Math.PI / 2; collar.position.y = 0.96; g.add(collar);
+  const neck = box(0.36, 0.3, 0.36, skin); neck.position.y = 1.05; g.add(neck);
+  const head = new THREE.Group(); head.position.y = 1.6; g.add(head);
+  const skull = new THREE.Mesh(new THREE.IcosahedronGeometry(0.58, 1), skin); skull.scale.set(0.95, 1.1, 0.95); head.add(skull);
+  const cap = new THREE.Mesh(new THREE.IcosahedronGeometry(0.62, 1), hair); cap.scale.set(1.0, 0.72, 1.0); cap.position.set(0, 0.25, -0.08); head.add(cap);
+  const bang = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.2, 0.25), hair); bang.position.set(0.05, 0.45, 0.42); bang.rotation.z = -0.15; head.add(bang);
+  for (const s_ of [-1, 1]) { const side = box(0.18, 0.75, 0.5, hair); side.position.set(s_ * 0.55, -0.05, -0.05); head.add(side); }
+  const tie = new THREE.Mesh(new THREE.TorusGeometry(0.09, 0.04, 4, 8), flat(FUCHSIA)); tie.position.set(0, 0.42, -0.6); head.add(tie);
+  const tail = new THREE.Group(); tail.position.set(0, 0.42, -0.64); head.add(tail);
+  const tailM = new THREE.Mesh(new THREE.ConeGeometry(0.22, 1.1, 5), hair); tailM.rotation.x = Math.PI; tailM.position.y = -0.55; tail.add(tailM);
   const eyes = [];
-  for (const s of [-1, 1]) { const e = box(0.2, 0.3, 0.03, eyeM); e.position.set(s * 0.33, 0.2, 0.84); head.add(e); eyes.push(e); }
-  const mouth = box(0.42, 0.1, 0.03, new THREE.MeshBasicMaterial({ color: "#ffffff" })); mouth.position.set(0, -0.22, 0.84); head.add(mouth);
-  const ant = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.5, 5), flat("#d9d9ff")); ant.position.y = 1.15; head.add(ant);
-  const bulb = new THREE.Mesh(new THREE.IcosahedronGeometry(0.13, 0), new THREE.MeshBasicMaterial({ color: BLUE })); bulb.position.y = 1.45; head.add(bulb);
-  const base = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.85, 0.7, 6), flat("#1b1c4f")); base.position.y = -0.1; g.add(base);
-  return { g, head, mouth, eyes, mouthBase: 0.1, bulb };
+  for (const s_ of [-1, 1]) {
+    const eye = box(0.13, 0.16, 0.04, flat("#15101c")); eye.position.set(s_ * 0.22, 0.05, 0.56); head.add(eye); eyes.push(eye);
+    const shine = box(0.04, 0.04, 0.02, new THREE.MeshBasicMaterial({ color: "#ffffff" })); shine.position.set(s_ * 0.22 + 0.03, 0.09, 0.585); head.add(shine);
+    const lash = box(0.2, 0.04, 0.04, hair); lash.position.set(s_ * 0.23, 0.17, 0.56); lash.rotation.z = s_ * -0.15; head.add(lash);
+    const ear = new THREE.Mesh(new THREE.OctahedronGeometry(0.08, 0), new THREE.MeshBasicMaterial({ color: FUCHSIA })); ear.position.set(s_ * 0.6, -0.3, 0.05); head.add(ear);
+  }
+  const nose = new THREE.Mesh(new THREE.ConeGeometry(0.07, 0.16, 4), skin); nose.rotation.x = Math.PI / 2; nose.position.set(0, -0.1, 0.6); head.add(nose);
+  const mouth = box(0.22, 0.12, 0.05, lip); mouth.position.set(0, -0.3, 0.55); head.add(mouth);
+  return { g, head, mouth, eyes, mouthBase: 0.12, tail };
 }
 
-const chars = [makeHost(), makeMascot()];
-for (const c of chars) { c.g.position.set(0, 0, 0); scene.add(c.g); }
+const who = window.CHAR === "creatrice" ? makeCreatrice() : makeHost();
+scene.add(who.g);
+const chars = [who];
 
 // Sol réfléchissant léger (toit-terrasse)
 const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 20), new THREE.MeshStandardMaterial({ color: "#0b0b24", roughness: 0.35, metalness: 0.4 }));
@@ -145,24 +157,26 @@ const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 function speakerAt(t) { // alterne à chaque changement de plan
   const cuts = window.CUTS || [];
   let k = 0; for (const c of cuts) if (t >= c) k++;
-  return { idx: k % 2, since: t - (k ? cuts[k - 1] : 0) };
+  return { idx: 0, shot: k, since: t - (k ? cuts[k - 1] : 0) };
 }
 
 function render3d(t) {
-  const { idx, since } = speakerAt(t);
+  const { idx, shot, since } = speakerAt(t);
+  const from = window.CHAR_FROM || 0;
   const cta = window.CTA || 1e9;
   chars.forEach((c, i) => {
     const on = i === idx;
-    c.g.visible = on;
+    c.g.visible = on && t >= from;
     if (!on) return;
     const a = clamp(amp(t) * 1.6);
     // apparition : petit rebond quand le plan commence
-    const pop = since < 0.35 ? 1 - Math.pow(1 - since / 0.35, 3) : 1;
+    const st = Math.min(since, t - from); const pop = st < 0.35 ? 1 - Math.pow(1 - Math.max(0, st) / 0.35, 3) : 1;
     const sc = 0.85 + 0.15 * pop;
     c.g.scale.setScalar(sc);
     c.g.position.y = -0.6 * (1 - pop);
     // bouche
-    c.mouth.scale.y = 0.35 + a * (i === 0 ? 1.9 : 3.2);
+    c.mouth.scale.y = 0.3 + a * (c.tail ? 1.3 : 0.95); c.mouth.scale.x = 1 - a * 0.15;
+    if (c.tail) c.tail.rotation.x = Math.sin(t * 2.4) * 0.12 + a * 0.1;
     // clignement toutes les ~3 s
     const bl = (t + i * 1.3) % 3.1; const close = bl < 0.12 ? 1 - Math.abs(bl - 0.06) / 0.06 : 0;
     c.eyes.forEach((e) => (e.scale.y = 1 - 0.85 * close));
@@ -176,7 +190,8 @@ function render3d(t) {
   // caméra : personnage en bas de l'image (texte au-dessus), léger travelling ; plus bas pendant l'appel final
   const k = smooth(clamp((t - cta) / 0.5));
   const punch = since < 0.4 ? (1 - since / 0.4) * 0.8 : 0;
-  const drift = Math.sin(t * 0.35) * 0.35;
+  const side = [0, 0.7, -0.6, 0.4, -0.3][shot % 5];
+  const drift = Math.sin(t * 0.35) * 0.35 + side;
   camera.position.set(drift, 2.5 + 1.2 * k, 9.4 + Math.sin(t * 0.25) * 0.25 + 1.2 * k - punch);
   camera.lookAt(drift * 0.4, 2.95 + 1.15 * k, 0);
   city.position.x = -drift * 0.8; // parallaxe

@@ -122,7 +122,7 @@ REELS = {
          props=[dict(type="dots", id="d1", y=1100, at=[2.32, 99, 99, 99])]),
     dict(end=8.85, lines=[(420, 260, [("*2", 4.72)]), (760, 92, [("Un prix et un délai clairs,", 5.33)]), (880, 104, [("*sous 24 à 48 h.", 6.93)])],
          props=[dict(type="dots", id="d2", y=1100, at=[0, 4.72, 99, 99])]),
-    dict(end=11.72, lines=[(1230, 260, [("*3", 8.88)]), (1530, 120, [("On s'occupe", 10.56), ("*de tout.", 11.12)])],
+    dict(end=11.72, lines=[(420, 260, [("*3", 10.22)]), (780, 120, [("On s'occupe", 10.56), ("*de tout.", 11.12)])],
          props=[dict(type="dots", id="d3", y=1100, at=[0, 0, 8.88, 99])]),
     dict(end=14.25, lines=[(420, 260, [("*4", 11.76)]), (760, 110, [("On relit ensemble,", 12.43)]), (880, 120, [("*puis on livre.", 13.4)])],
          props=[dict(type="dots", id="d4", y=1100, at=[0, 0, 0, 11.76])]),

@@ -5,6 +5,9 @@ import json, os, subprocess, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
 from specs import REELS
+CHAR = {"01-gta6-nuits": "host", "02-twitch-live-4h": "host", "03-youtubeurs": "host", "08-createurs-andry": "host", "10-miniatures": "host",
+        "04-restaurants": "creatrice", "05-instituts-luna": "creatrice", "06-coachs": "creatrice", "07-artisans": "creatrice", "09-methode": "creatrice"}
+FROM = {"01-gta6-nuits": 6.75}  # le sticker Lucia & Jason occupe le bas de l'écran avant
 SERIE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 for d in sys.argv[1:]:
     R = REELS[d]; base = os.path.join(SERIE, d)
@@ -16,7 +19,7 @@ for d in sys.argv[1:]:
         amp.append(float(np.sqrt((seg ** 2).mean())) if len(seg) else 0.0)
     m = max(amp) or 1; amp = [round(min(1, a / m * 1.3), 3) for a in amp]
     cuts = [round(s["end"], 2) for s in R["scenes"][:-1]]
-    js = f"window.AMP={json.dumps(amp)};window.CUTS={json.dumps(cuts)};window.CTA={R['cta']['in']};\n"
+    js = f"window.AMP={json.dumps(amp)};window.CUTS={json.dumps(cuts)};window.CTA={R['cta']['in']};window.CHAR=\"{CHAR[d]}\";window.CHAR_FROM={FROM.get(d, 0)};\n"
     open(os.path.join(base, "motion", "amp.js"), "w").write(js)
     h = os.path.join(base, "motion", "reel.html"); s = open(h).read()
     tag = '<script src="amp.js"></script><script type="module" src="../../../reels/_base/scene3d.js"></script>'
