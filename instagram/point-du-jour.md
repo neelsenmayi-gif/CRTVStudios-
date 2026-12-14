@@ -1,3 +1,7 @@
+# Point du 14/12/2026 (check du matin vérifié, 7 h 40)
+
+- Aucun changement. Aucune demande. Outils OK. Neelsen sans réponse depuis le 01/12.
+
 # Point du 13/12/2026 (check vérifié + bilan de semaine)
 
 - Semaine 07-12/12 : 0 publication, +1 vue, 11 abonnés, portée 0, aucune demande. 2e semaine d'arrêt complet. Neelsen sans réponse depuis le 01/12 (13 jours).
