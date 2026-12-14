@@ -38,16 +38,16 @@ Ce fichier résume toute la discussion de cadrage avec Neelsen (fondateur) pour 
 - Échanges avec Neelsen : tutoiement (demandé par Neelsen le 17/11).
 - Éviter les promesses non confirmées et les chiffres inventés.
 
-## Vidéos promo (montage) — préférences de Neelsen
-Notées le 14/12/2026 en préparant les 10 vidéos promo. Elles reprennent ce que Neelsen a validé sur le site et sur ses vidéos clients ; à corriger au fil de ses retours.
-- Format vertical 9:16, 1080×1920, 30 i/s, 10 à 20 s, pensé pour Instagram (Reels), TikTok et YouTube Shorts.
-- Même direction artistique que le site : fond nuit #05060d, lumières bleues (#2f2bff) en mouvement, accent dégradé fuchsia #ff2f8e → abricot #ff9c55 sur les mots-clés et les prix, Bricolage Grotesque condensée en gras, petits titres en Nunito arrondie, logo blanc avec reflet qui balaie + halo bleu/rose.
-- Rythme rapide, texte qui arrive mot par mot, balayage lumineux à chaque changement de plan, prix qui « comptent » jusqu'au montant, carte de fin : logo, « Demandez votre devis. », « Réponse sous 24 à 48 h », crtvstudios.fr, @crtvstudios_.
-- Vidéos clients : badge logo CRTV avec halo en haut à gauche + vignettage bleuté en haut du cadre (validé le 18/11), nom du client et secteur en bas à gauche quelques secondes, puis la vidéo seule ; le son d'origine du client est conservé.
-- Son : musique originale synthétisée (aucun son sous droits), 120 BPM, whoosh aux transitions, montée + impact sur la carte de fin, niveau −14 LUFS. Les sons tendance peuvent être ajoutés dans l'app au moment de publier.
-- Zones sûres : rien d'important dans les 220 px du haut, les 400 px du bas (légende, boutons) ni sur le bord droit (icônes).
-- Textes : vouvoiement, prix HT, uniquement des informations confirmées (offres, délais, méthode du site) ; aucun chiffre ni témoignage inventé ; mention Rockstar sur toute vidéo GTA 6.
-- Outils de montage : `scripts/videos-promo/` (générateur HTML + Playwright + ffmpeg, synthèse audio numpy, voir LISEZMOI). Les vidéos produites ne sont pas versionnées.
+## Vidéos / reels (montage) — préférences de Neelsen
+Source de vérité : `memoire/memoire-crtv.md` (§2 et §4) et `instagram/voice.md` sur la branche `claude/laughing-cannon-90em5n` (session « Instagram agent »). Résumé, vérifié le 14/12/2026 :
+- 9:16, 1080×1920, 15 à 20 s, faceless : voix off + texte à l'écran + motion design, charte du site (nuit, bleu électrique, touche fuchsia → abricot, logo CRTV qui arrive au centre puis se range en haut).
+- Accroche lisible dès la 1re image et adressée à la cible (« Streamers GTA 6 : … ») ; relance visuelle toutes les 3-4 s ; 6 à 8 mots max par écran.
+- Voix ElevenLabs « Hugo – Punchy French Creator » (eleven_v4), nettoyée (coupe-bas 90 Hz, -4 dB à 320 Hz, -1,5 dB à 800 Hz, +2 dB à 4 kHz, de-esser, compresseur, -14 LUFS). À l'oral « Creative Studios », à l'écran le logo CRTV.
+- **Aucun prix** dans les vidéos, **pas de @ ni de nom sous le logo**. Fin : « Écrivez CLIP en DM » (créateurs, streamers) ou « Écrivez DEVIS en DM » (commerces, pros, médias).
+- GTA 6 uniquement dans les reels clipping et YouTube (sticker Lucia et Jason toléré, pas de logo officiel). Extraits clients : seulement Luna Aesthetic et AndrySoGood, moins d'1 s, sans leur son, jamais dans les reels GTA ou clipping ; Le 144 : site uniquement.
+- Jamais « en interne » ni « des centaines » : « un réseau de monteurs qualifiés ». Aucune promesse de vues ni chiffre inventé.
+- Son : effets de `instagram/reels/_base/sfx/ok/` à -4 dB sous la voix, musiques originales ElevenLabs de `_base/musique/` (synthwave pour GTA, electro-hiphop créateurs/pros, chill-house commerces) baissées sous la voix.
+- Série 2 (10 reels, 14/12) : `instagram/serie2/` (générateur `_commun/gen.py` + `specs.py`, s'appuie sur `instagram/reels/_base/` de la branche Instagram). L'ancien générateur `scripts/videos-promo/` (prix à l'écran, sans voix) est abandonné.
 
 ## À confirmer / à brancher
 - Instagram : **@crtvstudios_** (https://www.instagram.com/crtvstudios_/), branché le 17/11 (lien DM via ig.me/m/crtvstudios_, pied de page, JSON-LD). Domaine **crtvstudios.fr** acheté chez IONOS et adresse **contact@crtvstudios.fr** créée chez IONOS par Neelsen le 17/11 (déjà utilisés partout sur le site ; TODO retirés). Mail : boîte IONOS conservée, ajoutée par Neelsen dans Gmail puis dans Outlook en IMAP le 17/11 (imap.ionos.fr 993 SSL, smtp.ionos.fr 465 SSL ; pas de Google Workspace ni Microsoft 365). Mails automatiques prévus via Brevo. **Problème en suspens (17/11) :** pas de notification sur iPad pour les mails reçus sur contact@ (boîte IONOS en IMAP dans Outlook/Gmail), alors que les comptes natifs notifient bien. Redirection IONOS déjà en place vers contact.crtvstudios@gmail.com (Gmail dédié CRTV), sans notification non plus ; pistes non terminées : ajouter ce Gmail comme compte Google dans Outlook, vérifier les spams / filtre « ne jamais envoyer dans le spam », app Mail d'Apple (relève 15 min), Microsoft 365 en dernier recours. Neelsen reprendra ce sujet plus tard. À garder intacte lors du passage du DNS chez Cloudflare (recopier à l'identique les enregistrements mail d'IONOS : MX, SPF, autodiscover).
