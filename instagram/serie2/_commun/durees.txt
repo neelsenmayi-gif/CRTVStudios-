@@ -1,0 +1,10 @@
+01-gta6-nuits 17.3
+02-twitch-live-4h 17.6
+03-youtubeurs 16.5
+04-restaurants 18.1
+05-instituts-luna 16.4
+06-coachs 16.2
+07-artisans 17.8
+08-createurs-andry 18.0
+09-methode 17.4
+10-miniatures 18.0
