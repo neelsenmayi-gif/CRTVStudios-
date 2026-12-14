@@ -6,7 +6,7 @@ Claude propose une priorité pour chaque nouvelle tâche (marquée « proposé �
 Format : `- [ ] [P?] Qui — Tâche (ajoutée le JJ/MM)`. Les tâches faites passent dans « Fait » avec la date.
 
 ## À faire
-- [ ] [P1] Claude — Contrôler les 10 vidéos montées par la session « Site CRTV Studios » (demande de Neelsen le 14/12) : règles + leçons envoyées à cette session, livraison attendue sur une branche du dépôt, puis vérification, corrections et renvoi à Neelsen (14/12)
+- [ ] [P1] Neelsen — Valider la série 2 (10 reels, instagram/livraison/serie2/) et choisir le planning de publication (14/12, proposé)
 - [ ] [P1] Neelsen — Le reel 02 « Combien vous a coûté » prévu samedi 12 h 10 n'est toujours PAS en ligne au 23/11 (3 publications au compteur) : le publier, par ex. mardi 24/11 (ajoutée le 22/11, proposé)
 - [ ] [P1] Neelsen — Reel 04 Médias et pros non publié dimanche : le placer mercredi 25/11 (22/11, proposé)
 - [ ] [P1] Neelsen — Reel 03 Commerces + Luna publication programmée par Claude pour le 01/12 12 h 10 puis ANNULÉE par Neelsen le 01/12 au matin (tâche supprimée, vidéo temporaire retirée) ; à publier quand Neelsen le décide (02 mercredi 2/12, 04 jeudi 3/12) (23/11, proposé)
@@ -36,6 +36,7 @@ Format : `- [ ] [P?] Qui — Tâche (ajoutée le JJ/MM)`. Les tâches faites pas
 - Chaque dimanche : bilan de la semaine (ig-audit), plan de la semaine (ig-plan), production des reels.
 
 ## Fait
+- [x] 14/12 — Série 2 (10 reels de la session Site CRTV) contrôlée par Claude ; 02, 03, 09 corrigés ; envoyée à Neelsen (instagram/livraison/serie2/)
 - [x] 23/11 — Plan de lancement Claude (pastilles) mis à jour par Claude et partagé à Lucas par Neelsen
 - [x] 21/11 — Nom de profil « CRTV STUDIOS | Montage vidéo » (Neelsen)
 - [x] 21/11 — Reel 01b publié (Claude via Windsor), reels 02-03-04 refaits (accroche dès l'image 1)
