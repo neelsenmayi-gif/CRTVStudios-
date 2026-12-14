@@ -55,6 +55,11 @@ résume TOUT le reste et pointe vers les détails. Mettre à jour à chaque déc
 - Scripts → voix ElevenLabs (connecteur Claude, offre Starter prise le 19/11) :
   voix « Hugo – Punchy French Creator » voice_id 3Tp5mYhT9wrfnry9pzvV, modèle eleven_v4,
   generations_count 1. Flow ElevenLabs de travail : pQVStBArmnJ0l9jyEnoD.
+- Série 2 en 3D (14/12, demande de Neelsen) : un seul personnage par reel. Personnage à lunettes (voix Hugo)
+  pour 01, 02, 03, 08, 10 ; créatrice (voix féminine « Léa - Bubbly and Fresh » voice_id wfDtV888aGZ8ogLCfmeT,
+  eleven_v4, demandée par Neelsen) pour 04, 05, 06, 07, 09. Scène : `instagram/reels/_base/scene3d.js` (three.js),
+  ajout : `instagram/serie2/_commun/add3d.py`, rendu : `rendu3d.sh`. Recalage des temps sur la voix Léa :
+  `VOIX_LEA` en fin de `specs.py` (ancrages ancien → nouveau temps). Voix Hugo conservée en `voix-hugo.mp3`.
 - Nettoyage voix (ffmpeg) : highpass 90, EQ -4 dB à 320 Hz, -1,5 dB à 800 Hz, +2 dB à 4 kHz,
   de-esser, compresseur, loudnorm -14 LUFS (commande dans l'historique : voir `instagram/reels/*/`).
 - Minutage des mots : transcription ElevenLabs Scribe (gratuite) → `data-s` des mots.

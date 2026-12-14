@@ -119,6 +119,8 @@ vague de nouveaux streamers), jamais une promesse de vues.
 - **Nom prononcé à l'oral : « Creative Studios »** (pas « CRTV Studios »).
   À l'écran, on affiche le logo CRTV.
 - Voix off de synthèse ElevenLabs, jeune, décontractée et accrocheuse.
+  Voix féminine (personnage « créatrice » des reels 3D, 14/12) : « Léa - Bubbly and Fresh »
+  (voice_id wfDtV888aGZ8ogLCfmeT, eleven_v4), demandée par Neelsen.
   Voix testée en premier : « Hugo – Punchy French Creator »
   (voice_id 3Tp5mYhT9wrfnry9pzvV), **choisie par Neelsen le 18/11** (Maxence
   testée et écartée). Modèle eleven_v4 (ou eleven_multilingual_v2, plus net).
