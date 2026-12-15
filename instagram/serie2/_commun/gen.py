@@ -6,6 +6,7 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from specs import REELS
 import layout3d
+import sons
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SERIE = os.path.dirname(HERE)
@@ -135,8 +136,9 @@ def prop_js(o):
 
 
 def build(d, R):
-    layout3d.apply(d, R)
+    R["charon"] = layout3d.apply(d, R)
     scenes, sc_html, props, css = {}, [], [], []
+    scene_of = {}
     start = 0.0
     for k, sc in enumerate(R["scenes"]):
         sid = f"s{k}"
@@ -145,6 +147,7 @@ def build(d, R):
         h = []
         for p_ in sc.get("props", []):
             h.append(prop_html(p_))
+            scene_of[p_["id"]] = (start, end)
             props += prop_js(p_)
         for (y, size, ws) in sc["lines"]:
             h.append(f'<div class="line" style="top:{y}px;font-size:{size}px">{words_html(ws)}</div>')
@@ -184,25 +187,8 @@ window.REEL = Object.assign({json.dumps(reel, ensure_ascii=False)}, {{
 """
     os.makedirs(os.path.join(SERIE, d, "motion"), exist_ok=True)
     open(os.path.join(SERIE, d, "motion", "reel.html"), "w").write(html)
-    # effets sonores
-    sfx = [[0.0, "impact", -5]]
-    for sid, (a, b) in list(scenes.items())[1:-1]:
-        sfx.append([round(a - 0.05, 2), "whoosh", -14])
-    for o in props:
-        if o["type"] == "pill": sfx.append([o["s"], "pop", -9])
-        if o["type"] == "phone": sfx.append([o["s"], "shine", -12])
-        if o["type"] == "clock" and o["s"] > 0: sfx.append([o["s"], "tick", -13])
-        if o["type"] == "thumb" and o["s"] > 0: sfx.append([o["s"], "glitch" if o.get("kind") == "bad" else "pop", -12])
-        if o["type"] == "post": sfx.append([o["strike"], "cut", -8])
-        if o["type"] == "dots": sfx += [[x, "tick", -14] for x in o["at"]]
-        if o["type"] == "vf": sfx.append([o["s"], "cut", -10])
-        if o["type"] == "illu":
-            sfx.append([round(o["s"], 2), "pop", -11])
-            sfx += [[round(x, 2), "pop", -12] for x in o.get("at", [])[1:]]
-            if o.get("s2"): sfx.append([round(o["s2"], 2), "shine", -10])
-    sfx += [[logo["in"], "impact", -5], [round(logo["in"] + 0.18, 2), "shine", -9], [logo["dock"], "whoosh", -15],
-            [cta["in"], "riser>", -15], [cta["type"], "typing", -8], [round(cta["type"] + 0.1 * len(R["kw"]) + 0.1, 2), "ding", -10]]
-    sfx.sort(key=lambda x: x[0])
+    # effets sonores (sons.py, version vive du 15/12)
+    sfx = sons.build(R, scenes, props, scene_of)
     json.dump(sfx, open(os.path.join(SERIE, d, "sfx.json"), "w"))
     open(os.path.join(SERIE, d, "script.txt"), "w").write(R["script"] + "\n")
     print("ok", d, "durée", R["dur"])

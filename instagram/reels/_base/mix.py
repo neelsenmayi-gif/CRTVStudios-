@@ -11,7 +11,7 @@ import json, os, subprocess, sys
 
 # Décalage voix/image du rendu (0 depuis le 20/11 ; 0,2 pour les reels 01 et 05 rendus avant).
 OFFSET = float(sys.argv[sys.argv.index("--offset") + 1]) if "--offset" in sys.argv else 0.0
-SFX_GAIN = -4  # baisse générale des effets sous la voix (demande de Neelsen, 19/11)
+SFX_GAIN = -2  # effets sous la voix : -4 le 19/11, remontés à -2 le 15/12 (Neelsen veut des effets plus vifs)
 base = os.path.dirname(os.path.abspath(__file__))
 reel = os.path.abspath(sys.argv[1])
 name = sys.argv[2]
