@@ -62,3 +62,4 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 15/12 7 h 40 (relevé vérifié) : reels 249 / 187 / 184 (+1 vue sur 01b). 11 abonnés. 3 publications. Vues compte : 34 le 13/12, 55 le 14/12 ; portée 0-1. 0 commentaire.
 15/12 : effets sonores renforcés sur les 10 reels illustrés (14 nouveaux sons ElevenLabs, sons.py, SFX_GAIN -2), remixés et renvoyés à Neelsen.
 15/12 (2e passe) : cloches, carillon, swooshs variés, applaudissements et ambiances de fond ajoutés aux 10 reels illustrés (mix.py gère les boucles d'ambiance), remixés et renvoyés.
+15/12 (3e passe, retour de Neelsen « trop de cloches ») : cloches retirées, 21 sons d'objets calés sur ce qu'on voit à l'écran, remixés et renvoyés.
