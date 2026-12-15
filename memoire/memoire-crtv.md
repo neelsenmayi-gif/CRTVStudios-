@@ -107,3 +107,8 @@ résume TOUT le reste et pointe vers les détails. Mettre à jour à chaque déc
   recalcul par `.claude/skills/bilan-instagram/verifier.py`) ; tout chiffre douteux est marqué « non vérifié ».
 - Dimanche : bilan de la semaine + production des reels de la semaine suivante (`instagram/plan.md`).
 - Liste des tâches priorisée : `memoire/taches.md` (Neelsen fixe les priorités).
+
+## Outils de sons (installés le 15/12/2026)
+- **Openverse** : skill `.claude/skills/sons-openverse` (API sans clé, toujours `--commercial`, crédits dans `instagram/reels/_base/sfx/openverse/CREDITS.md`). L'adresse de sortie du cloud est partagée : le quota anonyme du jour peut être épuisé (erreur 429, `anon_sustained` à 0) ; réessayer le lendemain.
+- **Real SFX** : skill `.claude/skills/real-sfx`, bibliothèques `sfx/ok` (67 sons ElevenLabs) + `sfx/openverse` + 78 sons d'interface CC0. Vérification : `python3 .claude/skills/real-sfx/scripts/setup.py check`. Toujours sur une copie du MP4.
+- **Earshot** : hors du dépôt, dans `/home/user/outils/earshot` (venv, torch CPU, extras listen+mcp), modèles dans `.cache/hf` (1,1 Go). À réinstaller à chaque nouvelle machine (commandes du README, clone + venv) ; modèles avec `HF_HUB_DISABLE_XET=1 earshot doctor --fetch` (hôtes autorisés : huggingface.co, us.aws.cdn.hf.co). Serveur MCP ajouté (`claude mcp add earshot --scope user -e EARSHOT_THREADS=3 -- earshot mcp`). **Jamais `earshot llm`** (envoie le son chez Google).
