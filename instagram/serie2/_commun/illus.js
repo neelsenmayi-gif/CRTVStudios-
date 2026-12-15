@@ -199,6 +199,7 @@ const screenGrad = (w, h, k = 0) => {
 Object.assign(ILLU, {
   // Pellicule qui défile, ciseaux, et les clips qui en sortent
   cut: {
+    bleed: true, // la pellicule traverse volontairement tout l'écran
     svg: () => `<g class="strip">${Array.from({ length: 14 }, (_, k) => `<rect x="${k * 150}" y="130" width="150" height="150" fill="#14163f" stroke="#2a2e6a" stroke-width="4"/><rect x="${k * 150 + 18}" y="160" width="114" height="90" rx="8" fill="${[BL, "#6f6bff", FU, AP][k % 4]}" opacity=".75"/>` +
       [0, 1, 2, 3].map((j) => `<rect x="${k * 150 + 12 + j * 36}" y="138" width="20" height="12" rx="3" fill="${NI}"/><rect x="${k * 150 + 12 + j * 36}" y="260" width="20" height="12" rx="3" fill="${NI}"/>`).join("")).join("")}</g>
       <g class="sc" transform="translate(500 205)"><g class="bl1"><path d="M0,0 L-150,-26 L-150,-6Z" fill="#dfe2ff"/><circle cx="40" cy="-40" r="30" fill="none" stroke="${FU}" stroke-width="14"/></g><g class="bl2"><path d="M0,0 L-150,26 L-150,6Z" fill="#c9cdff"/><circle cx="40" cy="40" r="30" fill="none" stroke="${FU}" stroke-width="14"/></g><circle r="9" fill="${NI}"/></g>
@@ -503,7 +504,15 @@ const ILLU_DEFS = `<defs><linearGradient id="gFA" x1="0" y1="0" x2="1" y2="1"><s
   <linearGradient id="gBL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f6bff"/><stop offset="1" stop-color="${BL}"/></linearGradient></defs>`;
 function illuBuild(o) {
   const el = document.getElementById(o.id);
-  el.innerHTML = `<svg viewBox="0 0 1000 720" width="1000" height="720">${ILLU_DEFS}<ellipse cx="500" cy="380" rx="620" ry="440" fill="url(#gDK)"/>${ILLU[o.k].svg(o)}</svg>`;
+  el.innerHTML = `<svg viewBox="0 0 1000 720" width="1000" height="720">${ILLU_DEFS}<ellipse cx="500" cy="380" rx="620" ry="440" fill="url(#gDK)"/><g class="ct">${ILLU[o.k].svg(o)}</g></svg>`;
+  // Réduit l'échelle si le dessin sortirait de l'écran (marge de 36 px de chaque côté) — corrige les cases coupées du 15/12.
+  if (!ILLU[o.k].bleed) {
+    try {
+      const b = el.querySelector(".ct").getBBox(), half = 540 - 36;
+      const lim = Math.min(half / Math.max(1, 500 - b.x), half / Math.max(1, b.x + b.width - 500));
+      o.sc = Math.min(o.sc || 1, lim);
+    } catch (e) { /* getBBox indisponible : on garde l'échelle prévue */ }
+  }
 }
 function illuRun(t, o) {
   const el = document.getElementById(o.id), x = ap_(t, o.s - 0.05, 0.4);

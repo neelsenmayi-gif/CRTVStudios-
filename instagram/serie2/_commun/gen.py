@@ -136,6 +136,10 @@ def prop_js(o):
 
 
 def build(d, R):
+    # pas d'écran vide avant le logo : la scène qui précède reste affichée jusqu'à son arrivée
+    for sc in R["scenes"]:
+        gap = R["logo"]["in"] - sc["end"]
+        if 0 < gap < 1.5: sc["end"] = round(R["logo"]["in"] - 0.05, 2)
     R["charon"] = layout3d.apply(d, R)
     scenes, sc_html, props, css = {}, [], [], []
     scene_of = {}
@@ -182,6 +186,7 @@ window.REEL = Object.assign({json.dumps(reel, ensure_ascii=False)}, {{
 </script>
 <script src="../../_commun/illus.js"></script>
 <script src="../../../reels/_base/base.js"></script>
+<script src="../../_commun/fx.js"></script>
 </body>
 </html>
 """

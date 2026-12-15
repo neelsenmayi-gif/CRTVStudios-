@@ -195,8 +195,8 @@ function render3d(t) {
   const punch = since < 0.4 ? (1 - since / 0.4) * 0.8 : 0;
   const side = [0, 0.7, -0.6, 0.4, -0.3][shot % 5];
   const drift = Math.sin(t * 0.35) * 0.35 + side;
-  camera.position.set(drift, 2.5 + 1.2 * k, 9.4 + Math.sin(t * 0.25) * 0.25 + 1.2 * k - punch);
-  camera.lookAt(drift * 0.4, 2.95 + 1.15 * k, 0);
+  camera.position.set(drift * (1 - 0.6 * k), 2.5 + 0.6 * k, 9.4 + Math.sin(t * 0.25) * 0.25 + 4.2 * k - punch);
+  camera.lookAt(drift * 0.4 * (1 - k), 2.95 + 1.0 * k, 0);
   city.position.x = -drift * 0.8; // parallaxe
   rimB.intensity = 26 + 8 * Math.sin(t * 2);
   renderer.render(scene, camera);

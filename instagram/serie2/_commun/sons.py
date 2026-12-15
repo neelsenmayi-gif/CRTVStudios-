@@ -8,6 +8,7 @@ Sons : instagram/reels/_base/sfx/ok/<nom>.wav (générés avec ElevenLabs, sauf 
 Sortie : [[t, nom, gain_dB], ...] et [[t, ambiance, gain_dB, durée], ...] pour mix.py
 (un nom suffixé de ">" se termine à t).
 """
+import os
 
 PI = 3.141592653589793
 TRANSITIONS = ["swoosh", "whip", "slide", "deepwhoosh"]
@@ -125,6 +126,11 @@ def illu_cues(o, end):
     return [x for x in c if x[0] < end]
 
 
+VARIANTES = {"pop": ["pop2", "pop3"], "slide": ["slide2"], "thump": ["thump2"], "whip": ["whip2"],
+             "mouse": ["mouse2"], "click": ["click2"], "tick": ["tick2"]}
+OK = os.path.join(os.path.dirname(__file__), "..", "..", "reels", "_base", "sfx", "ok")
+
+
 def build(R, scenes, props, scene_of):
     """Toutes les pistes d'effets d'un reel. scene_of[id] = (début, fin) de la scène d'une prop."""
     logo, cta = R["logo"], R["cta"]
@@ -180,6 +186,14 @@ def build(R, scenes, props, scene_of):
             continue
         last[x[1]] = x[0]
         out.append(x)
+    # variantes : les sons les plus fréquents alternent entre plusieurs prises (15/12)
+    seen = {}
+    for x in out:
+        n = x[1].rstrip(">")
+        vs = [v for v in VARIANTES.get(n, []) if os.path.exists(os.path.join(OK, v + ".wav"))]
+        if vs:
+            k = seen.get(n, 0); seen[n] = k + 1
+            x[1] = ([n] + vs)[k % (len(vs) + 1)] + (">" if x[1].endswith(">") else "")
     return out + ambiances(R, props, scene_of)
 
 
