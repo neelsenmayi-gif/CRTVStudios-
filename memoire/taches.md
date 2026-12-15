@@ -6,11 +6,10 @@ Claude propose une priorité pour chaque nouvelle tâche (marquée « proposé �
 Format : `- [ ] [P?] Qui — Tâche (ajoutée le JJ/MM)`. Les tâches faites passent dans « Fait » avec la date.
 
 ## À faire
-- [ ] [P1] Neelsen — Valider la série 2 (10 reels, instagram/livraison/serie2/) et choisir le planning de publication (14/12, proposé)
+- [ ] [P1] Neelsen — Valider la série 2 en 3D illustrée (10 reels, instagram/livraison/serie2-3d/, envoyée le 15/12) et choisir le planning de publication (14/12, proposé)
 - [ ] [P1] Neelsen — Le reel 02 « Combien vous a coûté » prévu samedi 12 h 10 n'est toujours PAS en ligne au 23/11 (3 publications au compteur) : le publier, par ex. mardi 24/11 (ajoutée le 22/11, proposé)
 - [ ] [P1] Neelsen — Reel 04 Médias et pros non publié dimanche : le placer mercredi 25/11 (22/11, proposé)
 - [ ] [P1] Neelsen — Reel 03 Commerces + Luna publication programmée par Claude pour le 01/12 12 h 10 puis ANNULÉE par Neelsen le 01/12 au matin (tâche supprimée, vidéo temporaire retirée) ; à publier quand Neelsen le décide (02 mercredi 2/12, 04 jeudi 3/12) (23/11, proposé)
-- [ ] [P1] Claude — Produire la nouvelle série (reels de 15-20 s, accroche dès l'image 1) : pas faite dimanche, 02 et 04 couvrent mardi et mercredi (23/11, proposé)
 - [ ] [P1] Neelsen — Ajouter « Écrivez DEVIS en DM » dans la bio (ajoutée le 21/11)
 - [ ] [P1] Neelsen + Claude — Configurer ManyChat CLIP / DEVIS par captures d'écran (19/11)
 - [ ] [P1] Neelsen — Répondre en DM à chaque commentaire CLIP / DEVIS dans l'heure (19/11, permanent)
@@ -36,6 +35,7 @@ Format : `- [ ] [P?] Qui — Tâche (ajoutée le JJ/MM)`. Les tâches faites pas
 - Chaque dimanche : bilan de la semaine (ig-audit), plan de la semaine (ig-plan), production des reels.
 
 ## Fait
+- [x] 15/12 — Série 2 refaite en 3D (Claude, demande de Neelsen) : personnage à lunettes (voix Hugo) / créatrice (voix Léa), illustrations animées sur chaque phrase ; 10 MP4 envoyés (instagram/livraison/serie2-3d/)
 - [x] 14/12 — Série 2 (10 reels de la session Site CRTV) contrôlée par Claude ; 02, 03, 09 corrigés ; envoyée à Neelsen (instagram/livraison/serie2/)
 - [x] 23/11 — Plan de lancement Claude (pastilles) mis à jour par Claude et partagé à Lucas par Neelsen
 - [x] 21/11 — Nom de profil « CRTV STUDIOS | Montage vidéo » (Neelsen)

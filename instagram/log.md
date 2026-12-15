@@ -59,3 +59,4 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 13/12 7 h 40 (relevé vérifié, bilan semaine 07-12/12) : 0 publication, +1 vue reels (05), 11 abonnés (stable), portée 0, 0 clic, 0 devis, 2 commentaires au niveau du compte (11/12) introuvables. Compte à l'arrêt depuis le 29/11.
 
 14/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 187 / 183). 11 abonnés. 3 publications. Portée 0 les 12 et 13/12.
+15/12 7 h 40 (relevé vérifié) : reels 249 / 187 / 184 (+1 vue sur 01b). 11 abonnés. 3 publications. Vues compte : 34 le 13/12, 55 le 14/12 ; portée 0-1. 0 commentaire.

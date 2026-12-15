@@ -1,3 +1,8 @@
+# Point du 15/12/2026 (check du matin vérifié, 7 h 40)
+
+- Compte inchangé : 11 abonnés, 3 reels (249 / 187 / 184 vues), portée 0-1. Aucune demande, aucun commentaire. Outils OK.
+- Série 2 en 3D illustrée (10 reels) envoyée à Neelsen le 15/12 : `instagram/livraison/serie2-3d/`. En attente de validation et du planning de publication.
+
 # Point du 14/12/2026 (check du matin vérifié, 7 h 40)
 
 - Aucun changement. Aucune demande. Outils OK. Neelsen sans réponse depuis le 01/12.
