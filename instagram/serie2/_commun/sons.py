@@ -115,8 +115,10 @@ def build(R, scenes, props, scene_of):
     logo, cta = R["logo"], R["cta"]
     sfx = [[0.0, "impact", -4], [0.02, "whup", -8]]
     # changement de scène : swoosh vif + whoosh d'ambiance
-    for sid, (a, b) in list(scenes.items())[1:-1]:
-        sfx += [[a - 0.12, "swoosh", -6], [a - 0.05, "whoosh", -14]]
+    # (alternance de trois swooshs pour ne pas répéter le même son)
+    TR = ["deepwhoosh", "whip", "slide"]
+    for j, (sid, (a, b)) in enumerate(list(scenes.items())[1:-1]):
+        sfx += [[a - 0.12, "swoosh", -6], [a - 0.05, "whoosh", -14], [a - 0.1, TR[j % 3], -7], [a + 0.08, "bell" if j % 2 else "bloop", -12]]
     # sous-titres : petit swoosh à chaque ligne, coup sourd sur chaque mot en dégradé
     for sc in R["scenes"]:
         for (y, size, ws) in sc["lines"]:
@@ -124,7 +126,11 @@ def build(R, scenes, props, scene_of):
                 sfx.append([ws[0][1] - 0.02, "swoosh", -15])
             for txt, t in ws:
                 if txt.startswith("*"):
-                    sfx += [[t, "thump", -9], [t + 0.02, "pop", -14]]
+                    sfx += [[t, "thump", -9], [t + 0.02, "pop", -14], [t + 0.03, "bloop", -12]]
+            # petite cloche sur le premier mot en couleur de chaque scène
+        gw = [t for (_, _, ws) in sc["lines"] for txt, t in ws if txt.startswith("*")]
+        if gw:
+            sfx.append([gw[0] + 0.04, "bell", -9])
     # apparition / départ du personnage 3D
     for a, b in R.get("charon", []):
         if a > 0.1:
@@ -133,7 +139,7 @@ def build(R, scenes, props, scene_of):
             sfx.append([b - 0.2, "whdown", -10])
     for o in props:
         t = o["type"]
-        if t == "pill": sfx += [[o["s"], "pop", -7], [o["s"] - 0.04, "swoosh", -14]]
+        if t == "pill": sfx += [[o["s"], "pop", -7], [o["s"] - 0.04, "slide", -11], [o["s"] + 0.03, "bloop", -11]]
         if t == "phone": sfx += [[o["s"], "shine", -11], [o["s"] + 0.1, "notif", -14]]
         if t == "clock" and o["s"] > 0: sfx.append([o["s"], "tick", -12])
         if t == "thumb" and o["s"] > 0: sfx.append([o["s"], "glitch" if o.get("kind") == "bad" else "pop", -10])
@@ -146,15 +152,48 @@ def build(R, scenes, props, scene_of):
     sfx += [[logo["in"] - 0.1, "whup", -8], [logo["in"], "impact", -4], [round(logo["in"] + 0.18, 2), "shine", -8],
             [logo["in"] + 0.2, "sparkle", -11], [logo["dock"], "whoosh", -13], [logo["dock"] - 0.05, "swoosh", -10],
             [cta["in"] - 0.1, "swoosh", -6], [cta["in"], "riser>", -14], [cta["in"] + 0.05, "boing", -11],
-            [cta["type"], "typing", -7]]
+            [cta["type"], "typing", -7], [cta["in"] + 0.1, "deepwhoosh", -8]]
     send = round(cta["type"] + 0.1 * len(R["kw"]) + 0.1, 2)
-    sfx += [[send - 0.05, "click", -6], [send, "send", -6], [send + 0.05, "ding", -9], [send + 0.35, "notif", -9]]
+    sfx += [[send - 0.05, "click", -6], [send, "send", -6], [send + 0.05, "ding", -9], [send + 0.35, "notif", -9],
+            [send + 0.1, "deskbell", -6], [send + 0.15, "chime", -7], [send + 0.25, "cheer", -12]]
+    sfx += [[logo["in"] + 0.05, "chime", -8], [R["hook"] - 0.1, "bell", -10]]
+    sfx = [x for x in sfx if x[0] < R["dur"] - 0.1]
     # nettoyage : pas deux fois le même son à moins de 90 ms, rien après la fin
-    sfx = sorted([[round(max(0.0, t), 2), n, g] for t, n, g in sfx if t < R["dur"] - 0.1], key=lambda x: x[0])
+    sfx = sorted([[round(max(0.0, t), 2), n, g] for t, n, g in sfx], key=lambda x: x[0])
     out, last = [], {}
     for t, n, g in sfx:
         if t - last.get(n, -9) < 0.09:
             continue
         last[n] = t
         out.append([t, n, g])
-    return out
+    return out + ambiances(R, props, scene_of)
+
+
+# Ambiance de fond par illustration (boucles de 6 s, très bas sous la voix)
+AMB = {"resto": "amb_kitchen", "filmphone": "amb_kitchen", "artisan": "amb_workshop", "trio": "amb_workshop",
+       "watchers": "amb_workshop", "beauty": "amb_salon", "crowd": "amb_stream", "player": "amb_stream"}
+
+
+def ambiances(R, props, scene_of):
+    out = []
+    if "GTA" in R["script"]:
+        out.append([0.0, "amb_city", -8, round(R["dur"], 2)])  # ville de nuit sous tout le reel GTA
+    for o in props:
+        if o["type"] != "illu":
+            continue
+        k = o["k"]
+        a = AMB.get(k)
+        if k == "duo":
+            a = {"artisan": "amb_workshop", "streamer": "amb_stream"}.get(o.get("left"), "amb_studio")
+        a = a or "amb_studio"
+        s, e = scene_of.get(o["id"], (o["s"], o["s"] + 3))
+        out.append([round(max(0.0, s), 2), a, -6, round(max(0.5, e - s), 2)])
+    out.append([round(R["cta"]["in"], 2), "amb_studio", -7, round(R["dur"] - R["cta"]["in"], 2)])
+    # deux ambiances identiques qui se suivent : une seule boucle continue
+    m = []
+    for x in out:
+        if m and m[-1][1] == x[1] and abs(m[-1][0] + m[-1][3] - x[0]) < 0.05:
+            m[-1][3] = round(x[0] + x[3] - m[-1][0], 2)
+        else:
+            m.append(x)
+    return m

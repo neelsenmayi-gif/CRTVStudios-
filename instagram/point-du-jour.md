@@ -1,7 +1,7 @@
 # Point du 15/12/2026 (check du matin vérifié, 7 h 40)
 
 - Compte inchangé : 11 abonnés, 3 reels (249 / 187 / 184 vues), portée 0-1. Aucune demande, aucun commentaire. Outils OK.
-- Série 2 en 3D illustrée (10 reels) envoyée à Neelsen le 15/12 : `instagram/livraison/serie2-3d/`. En attente de validation et du planning de publication. Le même jour, effets sonores renforcés à la demande de Neelsen (80 à 100 effets par reel, calés sur les animations : swooshs, marteau, ciseaux, déclencheur photo, notifications… ; `instagram/serie2/_commun/sons.py`), remixés sans refaire l'image et renvoyés.
+- Série 2 en 3D illustrée (10 reels) envoyée à Neelsen le 15/12 : `instagram/livraison/serie2-3d/`. En attente de validation et du planning de publication. Le même jour, effets sonores renforcés à la demande de Neelsen (80 à 100 effets par reel, calés sur les animations : swooshs, marteau, ciseaux, déclencheur photo, notifications… ; `instagram/serie2/_commun/sons.py`), remixés sans refaire l'image et renvoyés. 2e passe le même jour : cloches, carillon, 3 swooshs différents en alternance, applaudissements et ambiances de fond (cuisine, atelier, salon, studio, ville, live), 105 à 132 effets par reel.
 
 # Point du 14/12/2026 (check du matin vérifié, 7 h 40)
 

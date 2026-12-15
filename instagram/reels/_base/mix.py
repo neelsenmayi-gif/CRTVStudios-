@@ -2,7 +2,7 @@
 
 Usage : python3 instagram/reels/_base/mix.py instagram/reels/<dossier> <nom-de-livraison>
 Entrées : <dossier>/reel.mp4 (image), <dossier>/voix.mp3, <dossier>/sfx.json
-sfx.json : [[temps_en_s, "nom", gain_dB], ...] ; un nom suffixé de ">" (ex. "riser>")
+sfx.json : [[temps_en_s, "nom", gain_dB(, durée)], ...] (avec une durée : ambiance jouée en boucle) ; un nom suffixé de ">" (ex. "riser>")
            se termine au temps donné au lieu d'y commencer.
 Sortie : instagram/livraison/<nom-de-livraison>.mp4
 Les temps sont ceux de l'animation ; la voix et l'image sont décalées de 0,2 s au rendu.
@@ -31,14 +31,20 @@ total = dur(video)
 args = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", video, "-i", os.path.join(reel, "voix.mp3")]
 filters = [f"[1:a]aresample=48000,adelay={int(OFFSET*1000)}|{int(OFFSET*1000)},apad[voice]"]
 labels = ["[voice]"]
-for i, (t, n, g) in enumerate(cues):
+for i, cue in enumerate(cues):
+    t, n, g = cue[:3]
     end_anchor = n.endswith(">")
     n = n.rstrip(">")
     path = os.path.join(base, "sfx", "ok", n + ".wav")
-    start = t - (dur(path) if end_anchor else 0) + OFFSET
-    args += ["-i", path]
-    ms = max(0, int(round(start * 1000)))
-    filters.append(f"[{i+2}:a]volume={g + SFX_GAIN}dB,adelay={ms}|{ms}[s{i}]")
+    ms = max(0, int(round((t - (dur(path) if end_anchor else 0) + OFFSET) * 1000)))
+    if len(cue) > 3:
+        # ambiance en boucle : [t, "amb_x", gain, durée] avec fondu d'entrée et de sortie
+        d = cue[3]
+        args += ["-stream_loop", "-1", "-i", path]
+        filters.append(f"[{i+2}:a]atrim=0:{d},asetpts=N/SR/TB,afade=t=in:st=0:d=0.35,afade=t=out:st={max(0, d - 0.4)}:d=0.4,volume={g + SFX_GAIN}dB,adelay={ms}|{ms}[s{i}]")
+    else:
+        args += ["-i", path]
+        filters.append(f"[{i+2}:a]volume={g + SFX_GAIN}dB,adelay={ms}|{ms}[s{i}]")
     labels.append(f"[s{i}]")
 mixlabel = "[a]" if not music else "[fx]"
 filters.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:duration=first,atrim=0:{total}" + ("" if music else ",alimiter=limit=0.85:level=false") + mixlabel)
