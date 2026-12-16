@@ -1,3 +1,27 @@
+# Planning série 2 (3D illustrée), validé par Neelsen le 16/12/2026
+
+Vidéos : `instagram/livraison/serie2-3d/` (versions actuelles, préférées à Real SFX le 15/12).
+Légendes : `instagram/legendes/serie2/`. Heures de Paris. Publication par Neelsen (iPad) ou par Claude via Windsor, chaque fois avec son accord.
+
+| Jour | Heure | Reel | Mot-clé | Note |
+|---|---|---|---|---|
+| Jeu 17/12 | 18:40 | 01 GTA 6, les nuits de live | CLIP | Ouverture : accroche la plus forte |
+| Sam 19/12 | 12:10 | 04 Restaurants | DEVIS | |
+| Lun 21/12 | 18:40 | 02 Twitch, le live de 4 h | CLIP | Vacances scolaires |
+| Mar 22/12 | 12:10 | 05 Instituts + Luna Aesthetic | DEVIS | Collab avec Luna si elle accepte |
+| Mer 23/12 | 18:40 | 08 Créateurs + AndrySoGood | CLIP | Collab avec AndrySoGood si il ou elle accepte |
+| 24-25/12 | | pause | | |
+| Sam 26/12 | 12:10 | 03 YouTubeurs | CLIP | |
+| Lun 28/12 | 18:40 | 10 Miniatures | CLIP | |
+| Mar 29/12 | 12:10 | 09 La méthode en 4 étapes | DEVIS | À épingler sur le profil |
+| 30/12-3/1 | | pause | | |
+| Lun 4/1 | 12:10 | 06 Coachs | DEVIS | Saison des bonnes résolutions |
+| Mar 5/1 | 12:10 | 07 Artisans | DEVIS | |
+
+Bilan des heures (midi contre soir) à la routine du dimanche après 2 semaines.
+
+---
+
 # Planning Instagram — lancement, 1 reel par jour (mis à jour le 19/11)
 
 Compte @crtvstudios_ (neuf). Heures de Paris (France, Belgique, Suisse).
