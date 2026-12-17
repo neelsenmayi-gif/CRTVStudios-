@@ -64,3 +64,5 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 15/12 (2e passe) : cloches, carillon, swooshs variés, applaudissements et ambiances de fond ajoutés aux 10 reels illustrés (mix.py gère les boucles d'ambiance), remixés et renvoyés.
 15/12 (3e passe, retour de Neelsen « trop de cloches ») : cloches retirées, 21 sons d'objets calés sur ce qu'on voit à l'écran, remixés et renvoyés.
 15/12 (4e passe, demande de Neelsen : contrôle visuel + effets plus fluides + effets sonores variés) : illustrations larges ramenées dans l'écran (grilles et panneaux qui dépassaient sur 04, 07, 10), personnage de l'appel final cadré en entier (il était coupé en bas sur les 10 reels), plus d'écran vide avant le logo (09), effets visuels ajoutés (léger punch sur les mots en couleur, étincelles bleu/fuchsia/abricot aux changements de scène), 7 variantes de sons (pop, glissé, impact, whip, souris, clic) en rotation. Re-rendus et renvoyés.
+
+17/12 7 h 40 (relevé vérifié) : reels inchangés (249 / 187 / 184). 11 abonnés. 3 publications. Portée 0 les 15 et 16/12 (vues compte 62 et 43). 0 commentaire. Série 2 : reel 01 prévu ce soir 18 h 40.

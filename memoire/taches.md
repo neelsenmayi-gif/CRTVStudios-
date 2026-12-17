@@ -6,7 +6,8 @@ Claude propose une priorité pour chaque nouvelle tâche (marquée « proposé �
 Format : `- [ ] [P?] Qui — Tâche (ajoutée le JJ/MM)`. Les tâches faites passent dans « Fait » avec la date.
 
 ## À faire
-- [ ] [P1] Neelsen — Valider la série 2 en 3D illustrée (10 reels, instagram/livraison/serie2-3d/, envoyée le 15/12) et choisir le planning de publication (14/12, proposé)
+- [ ] [P1] Neelsen — Publier le reel 01 série 2 (GTA 6, nuits de live) jeudi 17/12 à 18 h 40, légende instagram/legendes/serie2/01-gta6-nuits.txt ; dire s'il publie lui-même ou si Claude programme (17/12, proposé)
+- [ ] [P2] Neelsen — Demander un post en collab à Luna (avant le 22/12) et AndrySoGood (avant le 23/12) (16/12, proposé)
 - [ ] [P1] Neelsen — Le reel 02 « Combien vous a coûté » prévu samedi 12 h 10 n'est toujours PAS en ligne au 23/11 (3 publications au compteur) : le publier, par ex. mardi 24/11 (ajoutée le 22/11, proposé)
 - [ ] [P1] Neelsen — Reel 04 Médias et pros non publié dimanche : le placer mercredi 25/11 (22/11, proposé)
 - [ ] [P1] Neelsen — Reel 03 Commerces + Luna publication programmée par Claude pour le 01/12 12 h 10 puis ANNULÉE par Neelsen le 01/12 au matin (tâche supprimée, vidéo temporaire retirée) ; à publier quand Neelsen le décide (02 mercredi 2/12, 04 jeudi 3/12) (23/11, proposé)
@@ -35,6 +36,7 @@ Format : `- [ ] [P?] Qui — Tâche (ajoutée le JJ/MM)`. Les tâches faites pas
 - Chaque dimanche : bilan de la semaine (ig-audit), plan de la semaine (ig-plan), production des reels.
 
 ## Fait
+- [x] 16/12 — Série 2 en 3D validée par Neelsen, planning de publication validé (17/12 → 5/1), 10 légendes écrites (instagram/legendes/serie2/)
 - [x] 15/12 — Série 2 refaite en 3D (Claude, demande de Neelsen) : personnage à lunettes (voix Hugo) / créatrice (voix Léa), illustrations animées sur chaque phrase ; 10 MP4 envoyés (instagram/livraison/serie2-3d/)
 - [x] 14/12 — Série 2 (10 reels de la session Site CRTV) contrôlée par Claude ; 02, 03, 09 corrigés ; envoyée à Neelsen (instagram/livraison/serie2/)
 - [x] 23/11 — Plan de lancement Claude (pastilles) mis à jour par Claude et partagé à Lucas par Neelsen
