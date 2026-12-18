@@ -6,7 +6,7 @@ Claude propose une priorité pour chaque nouvelle tâche (marquée « proposé �
 Format : `- [ ] [P?] Qui — Tâche (ajoutée le JJ/MM)`. Les tâches faites passent dans « Fait » avec la date.
 
 ## À faire
-- [ ] [P1] Neelsen — Publier le reel 01 série 2 (GTA 6, nuits de live) jeudi 17/12 à 18 h 40, légende instagram/legendes/serie2/01-gta6-nuits.txt ; dire s'il publie lui-même ou si Claude programme (17/12, proposé)
+- [ ] [P1] Neelsen — Publier le reel 01 série 2 (GTA 6, nuits de live) prévu jeudi 17/12 à 18 h 40 — PAS publié (vérifié le 18/12) : le publier dès que possible, ex. vendredi 18/12 18 h 40, puis décaler le planning ; légende instagram/legendes/serie2/01-gta6-nuits.txt ; dire s'il publie lui-même ou si Claude programme (17/12, proposé)
 - [ ] [P2] Neelsen — Demander un post en collab à Luna (avant le 22/12) et AndrySoGood (avant le 23/12) (16/12, proposé)
 - [ ] [P1] Neelsen — Le reel 02 « Combien vous a coûté » prévu samedi 12 h 10 n'est toujours PAS en ligne au 23/11 (3 publications au compteur) : le publier, par ex. mardi 24/11 (ajoutée le 22/11, proposé)
 - [ ] [P1] Neelsen — Reel 04 Médias et pros non publié dimanche : le placer mercredi 25/11 (22/11, proposé)

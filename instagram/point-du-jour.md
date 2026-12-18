@@ -1,3 +1,7 @@
+# Point du 18/12/2026 (check du matin vérifié, 7 h 40)
+
+- Reel 01 de la série 2 PAS publié hier soir (toujours 3 publications). 11 abonnés, reels inchangés (249 / 187 / 184), portée 0. Vues compte 71 le 17/12 (1 partage, 1 enregistrement). Aucun commentaire, aucune demande. Outils OK. Neelsen n'a pas répondu à la question publication (iPad ou Claude).
+
 # Point du 17/12/2026 (check du matin vérifié, 7 h 40)
 
 - Compte inchangé : 11 abonnés, 3 reels (249 / 187 / 184 vues), portée 0. Aucun commentaire, aucune demande. Outils OK. Série 2 validée le 16/12 avec son planning et ses légendes : premier reel (01 GTA 6) ce soir 18 h 40. En attente : Neelsen publie lui-même ou Claude programme.
