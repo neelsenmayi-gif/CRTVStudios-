@@ -1,3 +1,7 @@
+# Point du 19/12/2026 (check du matin vérifié, 7 h 41)
+
+- Reel 01 série 2 toujours pas publié (3 publications). 11 abonnés, portée 0, vues compte 78 (17/12) et 45 (18/12). Reel du 19/11 sorti de la fenêtre 30 j de Windsor gratuit (dernière valeur 249). ElevenLabs en paiement échoué (past_due). Aucun commentaire, aucune demande. Neelsen sans réponse depuis le 16/12.
+
 # Point du 18/12/2026 (check du matin vérifié, 7 h 40)
 
 - Reel 01 de la série 2 PAS publié hier soir (toujours 3 publications). 11 abonnés, reels inchangés (249 / 187 / 184), portée 0. Vues compte 71 le 17/12 (1 partage, 1 enregistrement). Aucun commentaire, aucune demande. Outils OK. Neelsen n'a pas répondu à la question publication (iPad ou Claude).
