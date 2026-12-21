@@ -1,3 +1,7 @@
+# Point du 21/12/2026 (check du matin vérifié, 7 h 38)
+
+- Plus aucun reel dans la fenêtre Windsor 30 j (dernier : 249 / 187 / 184). 11 abonnés, 3 publications, portée 0. Le 20/12 : 5 partages et 2 enregistrements au niveau du compte (contenu non identifiable). 0 commentaire, 0 devis. ElevenLabs toujours past_due. Neelsen sans réponse depuis le 16/12 ; planning décalé proposé (01 ce soir 18 h 40).
+
 # Point du 20/12/2026 (check vérifié + bilan de semaine)
 
 - Semaine 14-19/12 : 0 publication, 11 abonnés, portée 0, 335 vues compte, 0 commentaire, 0 devis. Série 2 validée le 16/12 mais aucun reel publié (01 prévu le 17, 04 prévu le 19). Reel 05 sorti à son tour de la fenêtre Windsor 30 j (dernier : 187). ElevenLabs toujours past_due. Neelsen sans réponse depuis le 16/12. Proposition : décaler la série 2 (01 dès lundi 21/12).
