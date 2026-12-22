@@ -1,3 +1,7 @@
+# Point du 22/12/2026 (check du matin vérifié, 7 h 39)
+
+- Reel 01 série 2 toujours pas publié (3 publications, planning décalé non validé). 11 abonnés, portée 0, vues compte 41 le 21/12. 0 commentaire, 0 devis. ElevenLabs past_due. Le 21/12, Neelsen a demandé les 10 vidéos par SwissTransfer : envoi refusé par le site (reCAPTCHA), vidéos envoyées en pièces jointes à la place.
+
 # Point du 21/12/2026 (check du matin vérifié, 7 h 38)
 
 - Plus aucun reel dans la fenêtre Windsor 30 j (dernier : 249 / 187 / 184). 11 abonnés, 3 publications, portée 0. Le 20/12 : 5 partages et 2 enregistrements au niveau du compte (contenu non identifiable). 0 commentaire, 0 devis. ElevenLabs toujours past_due. Neelsen sans réponse depuis le 16/12 ; planning décalé proposé (01 ce soir 18 h 40).

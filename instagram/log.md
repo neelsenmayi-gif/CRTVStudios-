@@ -70,3 +70,5 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 19/12 7 h 41 (relevé vérifié) : 05 = 187, 01b = 184 ; 01 (19/11) hors fenêtre Windsor 30 j (dernier : 249). 11 abonnés, 3 publications. Portée 0 ; vues compte 78 le 17/12 (révisé) et 45 le 18/12. 0 commentaire. ElevenLabs past_due.
 20/12 7 h 39 (relevé vérifié, bilan semaine 14-19/12) : 01b = 184 ; 05 hors fenêtre Windsor (dernier 187 au 19/12) ; 01 (dernier 249). 11 abonnés, 3 publications. Portée 0, vues compte 335 sur 6 jours. 0 commentaire, 0 devis. Série 2 non démarrée (01 et 04 non publiés).
 21/12 7 h 38 (relevé vérifié) : plus aucun reel suivi par Windsor (tous > 30 j ; derniers 249 / 187 / 184). 11 abonnés, 3 publications. Portée 0 ; vues compte 38 (19/12, révisé) et 36 (20/12) ; 20/12 : 5 partages, 2 enregistrements. 0 commentaire.
+22/12 7 h 39 (relevé vérifié) : aucun reel suivi (tous > 30 j). 11 abonnés, 3 publications. Portée 0 ; vues compte 39 (20/12, révisé) et 41 (21/12). 0 commentaire.
+21/12 : 10 vidéos série 2 envoyées à Neelsen en pièces jointes (SwissTransfer refuse les envois automatisés, reCAPTCHA).
