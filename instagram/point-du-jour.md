@@ -1,3 +1,7 @@
+# Point du 23/12/2026 (check du matin vérifié, 7 h 39)
+
+- Pic le 22/12 : 405 vues compte (40 les jours d'avant), 16 comptes engagés, 14 j'aime, 4 partages, mais portée 1 et aucune nouvelle publication ni story visible dans Windsor (media_count 3). Source à confirmer par Neelsen (reel 01 publié ? story ?). 11 abonnés. 0 commentaire, 0 devis. Vidéos renvoyées à Neelsen le 22/12. ElevenLabs past_due.
+
 # Point du 22/12/2026 (check du matin vérifié, 7 h 39)
 
 - Reel 01 série 2 toujours pas publié (3 publications, planning décalé non validé). 11 abonnés, portée 0, vues compte 41 le 21/12. 0 commentaire, 0 devis. ElevenLabs past_due. Le 21/12, Neelsen a demandé les 10 vidéos par SwissTransfer : envoi refusé par le site (reCAPTCHA), vidéos envoyées en pièces jointes à la place.

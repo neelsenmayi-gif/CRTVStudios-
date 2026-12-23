@@ -72,3 +72,4 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 21/12 7 h 38 (relevé vérifié) : plus aucun reel suivi par Windsor (tous > 30 j ; derniers 249 / 187 / 184). 11 abonnés, 3 publications. Portée 0 ; vues compte 38 (19/12, révisé) et 36 (20/12) ; 20/12 : 5 partages, 2 enregistrements. 0 commentaire.
 22/12 7 h 39 (relevé vérifié) : aucun reel suivi (tous > 30 j). 11 abonnés, 3 publications. Portée 0 ; vues compte 39 (20/12, révisé) et 41 (21/12). 0 commentaire.
 21/12 : 10 vidéos série 2 envoyées à Neelsen en pièces jointes (SwissTransfer refuse les envois automatisés, reCAPTCHA).
+23/12 7 h 39 (relevé vérifié) : 22/12 = 405 vues compte, 16 engagés, 14 j'aime, 4 partages, 1 enreg., portée 1 ; aucune publication ni story listée (media_count 3) : source inconnue. 11 abonnés. 0 commentaire.
