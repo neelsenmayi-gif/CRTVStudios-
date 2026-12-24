@@ -1,3 +1,7 @@
+# Point du 24/12/2026 (check du matin vérifié, 7 h 39)
+
+- Pic confirmé : 421 vues compte le 22/12 (révisé) et 125 le 23/12, toujours sans publication ni story visible (media_count 3). 11 abonnés. 0 commentaire, 0 devis. Neelsen n'a pas dit d'où viennent les vues. Pause de Noël 24-25/12. ElevenLabs past_due.
+
 # Point du 23/12/2026 (check du matin vérifié, 7 h 39)
 
 - Pic le 22/12 : 405 vues compte (40 les jours d'avant), 16 comptes engagés, 14 j'aime, 4 partages, mais portée 1 et aucune nouvelle publication ni story visible dans Windsor (media_count 3). Source à confirmer par Neelsen (reel 01 publié ? story ?). 11 abonnés. 0 commentaire, 0 devis. Vidéos renvoyées à Neelsen le 22/12. ElevenLabs past_due.
