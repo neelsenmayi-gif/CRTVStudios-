@@ -1,3 +1,7 @@
+# Point du 25/12/2026 (check du matin vérifié, 7 h 39)
+
+- Vues compte toujours élevées : 421 (22/12), 130 (23/12), 337 (24/12), 14 engagés et 5 partages le 24/12, sans publication ni story visible (media_count 3). 11 abonnés, 0 commentaire, 0 devis. Pause de Noël. ElevenLabs past_due.
+
 # Point du 24/12/2026 (check du matin vérifié, 7 h 39)
 
 - Pic confirmé : 421 vues compte le 22/12 (révisé) et 125 le 23/12, toujours sans publication ni story visible (media_count 3). 11 abonnés. 0 commentaire, 0 devis. Neelsen n'a pas dit d'où viennent les vues. Pause de Noël 24-25/12. ElevenLabs past_due.

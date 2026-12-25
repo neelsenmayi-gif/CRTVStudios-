@@ -74,3 +74,4 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 21/12 : 10 vidéos série 2 envoyées à Neelsen en pièces jointes (SwissTransfer refuse les envois automatisés, reCAPTCHA).
 23/12 7 h 39 (relevé vérifié) : 22/12 = 405 vues compte, 16 engagés, 14 j'aime, 4 partages, 1 enreg., portée 1 ; aucune publication ni story listée (media_count 3) : source inconnue. 11 abonnés. 0 commentaire.
 24/12 7 h 39 (relevé vérifié) : vues compte 421 (22/12, révisé) et 125 (23/12) ; 23/12 : 4 engagés, 4 j'aime, 2 partages. Aucune publication listée (media_count 3). 11 abonnés. 0 commentaire.
+25/12 7 h 39 (relevé vérifié) : vues compte 130 (23/12, révisé) et 337 (24/12) ; 24/12 : 14 engagés, 11 j'aime, 5 partages, 1 enreg. Aucune publication listée (media_count 3). 11 abonnés. 0 commentaire.
