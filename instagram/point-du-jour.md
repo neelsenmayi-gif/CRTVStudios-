@@ -1,3 +1,7 @@
+# Point du 26/12/2026 (check du matin vérifié, 7 h 39)
+
+- Vues compte élevées 4 jours sur 4 : 421 / 130 / 408 (révisé) / 414 (22-25/12), toujours sans publication visible, 0 abonné gagné. 1 commentaire compté le 25/12 mais absent de la liste (à vérifier dans l'app). 0 devis. Reel 01 prévu aujourd'hui 12 h 10 (planning décalé). ElevenLabs past_due.
+
 # Point du 25/12/2026 (check du matin vérifié, 7 h 39)
 
 - Vues compte toujours élevées : 421 (22/12), 130 (23/12), 337 (24/12), 14 engagés et 5 partages le 24/12, sans publication ni story visible (media_count 3). 11 abonnés, 0 commentaire, 0 devis. Pause de Noël. ElevenLabs past_due.
