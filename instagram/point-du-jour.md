@@ -1,3 +1,7 @@
+# Point du 27/12/2026 (check vérifié + bilan de semaine)
+
+- Semaine 21-26/12 : 0 publication, 1 513 vues compte (pic 22-25/12, origine non vérifiée, retombé à 82 le 26/12), 41 j'aime, 13 partages, 0 abonné gagné (11), 0 clic, 0 devis. Reel 01 série 2 toujours pas publié (prévu 17/12, puis 21/12, puis 26/12). Nouveau planning proposé : 01 lun 28/12 18 h 40, 04 mar 29/12 12 h 10, pause 30/12-3/1, reprise lun 4/1. ElevenLabs past_due. Neelsen : dernier message le 22/12 (demande des vidéos).
+
 # Point du 26/12/2026 (check du matin vérifié, 7 h 39)
 
 - Vues compte élevées 4 jours sur 4 : 421 / 130 / 408 (révisé) / 414 (22-25/12), toujours sans publication visible, 0 abonné gagné. 1 commentaire compté le 25/12 mais absent de la liste (à vérifier dans l'app). 0 devis. Reel 01 prévu aujourd'hui 12 h 10 (planning décalé). ElevenLabs past_due.
