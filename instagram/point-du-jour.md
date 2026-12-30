@@ -1,3 +1,7 @@
+# Point du 30/12/2026 (check du matin vérifié, 7 h 39)
+
+- Reel 01 toujours pas publié (3 publications). 12 abonnés. Vues compte 96 (28/12, révisé) et 103 (29/12). 0 commentaire listé, 0 devis. ElevenLabs past_due. Pause du Nouvel An 30/12-3/1, reprise proposée lun 4/1 18 h 40 avec le 01.
+
 # Point du 29/12/2026 (check du matin vérifié, 7 h 39)
 
 - Reel 01 toujours pas publié hier (3 publications). 12 abonnés. Vues compte 113 (27/12, révisé) et 87 (28/12, 4 partages). 0 commentaire listé, 0 devis. ElevenLabs past_due. Pause du Nouvel An prévue 30/12-3/1 : reel 04 proposé aujourd'hui 12 h 10 ou 01 + 04 reportés au 4/1.

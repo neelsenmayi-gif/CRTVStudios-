@@ -79,3 +79,4 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 27/12 7 h 39 (relevé vérifié, bilan semaine 21-26/12) : 0 publication, 1 513 vues compte, 41 j'aime, 13 partages, 1 commentaire (25/12, introuvable), 0 clic, 0 abonné gagné (11). Vues : 431 le 25/12 (révisé), 82 le 26/12. Reel 01 non publié.
 28/12 7 h 39 (relevé vérifié) : 12 abonnés (+1). Vues compte 85 (26/12, révisé) et 99 (27/12), 0 engagement le 27/12. 3 publications. 0 commentaire listé.
 29/12 7 h 39 (relevé vérifié) : 12 abonnés. Vues compte 113 (27/12, révisé) et 87 (28/12) ; 28/12 : 3 engagés, 3 j'aime, 4 partages. 3 publications. 0 commentaire.
+30/12 7 h 39 (relevé vérifié) : 12 abonnés. Vues compte 96 (28/12, révisé) et 103 (29/12) ; 29/12 : 4 engagés, 3 j'aime, 2 partages. 3 publications. 0 commentaire.
