@@ -1,3 +1,7 @@
+# Point du 02/01/2027 (check du matin vérifié, 7 h 39)
+
+- 13 abonnés, 48 abonnements (-1). Vues compte 82 (31/12, révisé) et 139 (01/01). Toujours 3 publications. 0 commentaire listé, 0 devis. ElevenLabs past_due. Reprise proposée lun 4/1 18 h 40 avec le 01 (toujours pas validée). Demain dimanche : bilan de semaine.
+
 # Point du 01/01/2027 (check du matin vérifié, 7 h 39)
 
 - 13 abonnés. Vues compte 449 (30/12, révisé) et 81 (31/12). Toujours 3 publications. 0 commentaire listé, 0 devis. ElevenLabs past_due. Pause du Nouvel An jusqu'au 3/1, reprise proposée lun 4/1 18 h 40 avec le 01. SAS : immatriculation prévue début janvier (pages légales à compléter ensuite).

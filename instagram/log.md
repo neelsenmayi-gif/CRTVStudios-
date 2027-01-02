@@ -82,3 +82,4 @@ Explication probable de la portée du 24 au 28/11 (~170-230/jour puis ~0) : test
 30/12 7 h 39 (relevé vérifié) : 12 abonnés. Vues compte 96 (28/12, révisé) et 103 (29/12) ; 29/12 : 4 engagés, 3 j'aime, 2 partages. 3 publications. 0 commentaire.
 31/12 7 h 39 (relevé vérifié) : 13 abonnés (+1). Vues compte 125 (29/12, révisé) et 437 (30/12 : 10 engagés, 8 j'aime, 3 partages, 1 enregistrement). 3 publications. 0 commentaire.
 01/01 7 h 39 (relevé vérifié) : 13 abonnés. Vues compte 449 (30/12, révisé) et 81 (31/12). 3 publications. 0 commentaire.
+02/01 7 h 39 (relevé vérifié) : 13 abonnés, 48 abonnements. Vues compte 82 (31/12, révisé) et 139 (01/01 : 5 engagés, 4 j'aime, 1 partage). 3 publications. 0 commentaire.
